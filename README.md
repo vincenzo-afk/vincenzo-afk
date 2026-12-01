@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 46m ago)
+STATUS ............ ● BUILDING (vincenzo-afk pushed 3h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -52,7 +52,7 @@ EXPERIMENTAL ...... Speech / Multimodal / Blockchain identity
 [![skill tree — click for loadout](assets/skill-tree.svg)](#-loadout)
 
 <!-- OS:skill-mix -->
-Live language mix behind this tree (real repo data, Nov 2026): **TypeScript 30 · JavaScript 27 · Python 24 · Rust 3 · HTML 3 · Java 2 · CSS 2 · Dart 2 · Kotlin 2** — 110 public repos. Language counts describe the repos, not skill claims.
+Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 30 · JavaScript 27 · Python 24 · Rust 3 · HTML 3 · Java 2 · CSS 2 · Dart 2 · Kotlin 2** — 110 public repos. Language counts describe the repos, not skill claims.
 <!-- /OS:skill-mix -->
 
 ---
@@ -61,14 +61,14 @@ Live language mix behind this tree (real repo data, Nov 2026): **TypeScript 30 �
 [![telemetry — click for live profile](assets/telemetry.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:telemetry-table -->
-| Metric | Live value (2026-11-30) | Source |
+| Metric | Live value (2026-12-01) | Source |
 |---|---|---|
 | Public repositories | **110** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,229** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **3,268** | public contribution graph (parsed, no auth) |
+| Contributions (1y) | **3,270** | public contribution graph (parsed, no auth) |
 | Followers / Following | **136 / 115** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 46m ago** | repos sorted by `pushed_at` |
+| Last push | **vincenzo-afk, 3h ago** | repos sorted by `pushed_at` |
 | Fresh builds | vincenzo-afk · VantaDNS · Mika | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
@@ -83,7 +83,7 @@ Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is un
 | # | Mission | Status | Live repo |
 |---|---|---|---|
 | 001 | **DEVNEXUS** — AI-powered developer command center: GitHub context, progress narratives, smart TODOs, hackathon planning. | ● OPERATIONAL | [vincenzo-afk/DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) · 41★ · 2mo ago |
-| 002 | **NEXUS-ENGINE** — Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | ● OPERATIONAL | [vincenzo-afk/NEXUS-ENGINE](https://github.com/vincenzo-afk/NEXUS-ENGINE) · 39★ · 28d ago |
+| 002 | **NEXUS-ENGINE** — Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | ● OPERATIONAL | [vincenzo-afk/NEXUS-ENGINE](https://github.com/vincenzo-afk/NEXUS-ENGINE) · 40★ · 28d ago |
 | 003 | **Zen-2** — 124M-parameter decoder-only LLM from scratch — RoPE, RMSNorm, SwiGLU, GQA, KV Cache, BPE. | ● RESEARCH | [vincenzo-afk/Zen-2](https://github.com/vincenzo-afk/Zen-2) · 38★ · 3mo ago |
 | 004 | **NOVA-exe** — Local-first desktop AI agent platform. Most recently pushed repo — under active construction. | ● BUILDING | [vincenzo-afk/NOVA-exe](https://github.com/vincenzo-afk/NOVA-exe) · 23★ · 1mo ago |
 | 005 | **Kernel-One** — Industrial AI operating environment — every AI action controlled, auditable, permission-aware. | ● BUILDING | [vincenzo-afk/Kernel-One](https://github.com/vincenzo-afk/Kernel-One) · 23★ · 2mo ago |
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🌌 NOW PLAYING: GALAXY** — fueled by **3,268 real contributions** across **196 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
+**🌌 NOW PLAYING: GALAXY** — fueled by **3,270 real contributions** across **196 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ████████░░░░░░░░░░░░░░  35%  (12,876 XP)
+XP  ████████░░░░░░░░░░░░░░  35%  (12,878 XP)
 
 REPOS ×110 ............ +20 XP each
 STARS ×3,229 ......... +2 XP each
 FOLLOWERS ×136 ....... +5 XP each
-GRIND ×3,268 .... +1 XP each
+GRIND ×3,270 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
+05:17  pushed to VantaDNS
+05:17  created branch in Mika
 06:33  pushed to VantaDNS
 06:23  starred Mika
 15:10  pushed to CrewPilot
 12:27  created branch in CrewPilot
 06:26  pushed to Glyph
-06:09  created branch in Glyph
-04:51  created branch in enterprise-rag-rocm
 ```
 <!-- /OS:transmissions -->
 
@@ -193,7 +193,7 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 │ Kernel-One        ● DEVELOPMENT     │
 │ CypherID          ● DEVELOPMENT     │
 │                                     │
-│ LAST SYNC         2026-11-30 UTC    │
+│ LAST SYNC         2026-12-01 UTC    │
 └─────────────────────────────────────┘
 ```
 
@@ -298,7 +298,7 @@ SIDE QUESTS
 ## 📊 DEVELOPER TELEMETRY
 
 <!-- OS:top-repos -->
-Top repositories by stars (live, 2026-11-30) — click any row to warp in:
+Top repositories by stars (live, 2026-12-01) — click any row to warp in:
 
 | Repo | ★ | Lang | Last push |
 |---|---|---|---|
@@ -343,8 +343,8 @@ Something better was installed.
 <!-- OS:footer -->
 ```
 ────────────────────────────────────────
-BK.DEV SYSTEM · VERSION 26.11.30
-LAST SYNCHRONIZED 2026-11-30 UTC · SOURCE api.github.com/users/vincenzo-afk
+BK.DEV SYSTEM · VERSION 26.12.01
+LAST SYNCHRONIZED 2026-12-01 UTC · SOURCE api.github.com/users/vincenzo-afk
 Built with: GitHub API · GitHub Actions · Node · SVG · SMIL
 [ SOURCE ] [ PROJECTS ] [ CONTACT: itsmebk2007@gmail.com ]
 ────────────────────────────────────────
