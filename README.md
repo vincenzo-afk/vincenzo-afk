@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 3h ago)
+STATUS ............ ● BUILDING (vincenzo-afk pushed 9h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -64,11 +64,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 30 �
 | Metric | Live value (2026-12-08) | Source |
 |---|---|---|
 | Public repositories | **111** | `api.github.com/users/vincenzo-afk` |
-| Stars earned | **3,226** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **3,765** | public contribution graph (parsed, no auth) |
+| Stars earned | **3,227** | sum of `stargazers_count` over all repos |
+| Contributions (1y) | **3,766** | public contribution graph (parsed, no auth) |
 | Followers / Following | **139 / 115** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 3h ago** | repos sorted by `pushed_at` |
+| Last push | **vincenzo-afk, 9h ago** | repos sorted by `pushed_at` |
 | Fresh builds | vincenzo-afk · CC-GENERATOR · VantaDNS | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🚀 NOW PLAYING: SPACE MISSION** — fueled by **3,765 real contributions** across **201 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🐍 SNAKE RUN**. The game changes; the grind data never lies.
+**🚀 NOW PLAYING: SPACE MISSION** — fueled by **3,766 real contributions** across **202 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🐍 SNAKE RUN**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ████████████░░░░░░░░░░  56%  (13,402 XP)
+XP  ████████████░░░░░░░░░░  56%  (13,405 XP)
 
 REPOS ×111 ............ +20 XP each
-STARS ×3,226 ......... +2 XP each
+STARS ×3,227 ......... +2 XP each
 FOLLOWERS ×139 ....... +5 XP each
-GRIND ×3,765 .... +1 XP each
+GRIND ×3,766 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -307,7 +307,7 @@ Top repositories by stars (live, 2026-12-08) — click any row to warp in:
 | [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Sep 10 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
-| [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 07 |
+| [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 08 |
 | [xithsense](https://github.com/vincenzo-afk/xithsense) | 40 | Python | Nov 05 |
 <!-- /OS:top-repos -->
 
