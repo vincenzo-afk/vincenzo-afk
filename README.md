@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (VantaDNS pushed 1h ago)
+STATUS ............ ● BUILDING (DropLink pushed 2h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 �
 |---|---|---|
 | Public repositories | **112** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,230** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **3,800** | public contribution graph (parsed, no auth) |
+| Contributions (1y) | **3,859** | public contribution graph (parsed, no auth) |
 | Followers / Following | **140 / 114** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **VantaDNS, 1h ago** | repos sorted by `pushed_at` |
-| Fresh builds | VantaDNS · HirePattern · vincenzo-afk | last 3 pushes |
+| Last push | **DropLink, 2h ago** | repos sorted by `pushed_at` |
+| Fresh builds | DropLink · Bio-builder · vincenzo-afk | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🐍 NOW PLAYING: SNAKE RUN** — fueled by **3,800 real contributions** across **205 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
+**🐍 NOW PLAYING: SNAKE RUN** — fueled by **3,859 real contributions** across **205 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  █████████████░░░░░░░░░  58%  (13,470 XP)
+XP  █████████████░░░░░░░░░  61%  (13,529 XP)
 
 REPOS ×112 ............ +20 XP each
 STARS ×3,230 ......... +2 XP each
 FOLLOWERS ×140 ....... +5 XP each
-GRIND ×3,800 .... +1 XP each
+GRIND ×3,859 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
+04:18  pushed to VantaDNS
+06:46  pushed to VantaDNS
 07:03  pushed to VantaDNS
 07:06  pushed to VantaDNS
 13:49  public activity in HirePattern
 05:11  pushed to VantaDNS
 13:43  created branch in CC-GENERATOR
-14:05  pushed to CC-GENERATOR
-14:40  pushed to VantaDNS
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 112 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — VantaDNS, HirePattern, vincenzo-afk in active development
+└── Building systems instead of demos — DropLink, Bio-builder, vincenzo-afk in active development
 ```
 <!-- /OS:lore -->
 
