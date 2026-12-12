@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,231** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,013** | public contribution graph (parsed, no auth) |
+| Contributions (1y) | **4,040** | public contribution graph (parsed, no auth) |
 | Followers / Following | **142 / 114** | user profile |
 | Forks | **27** | sum of `forks_count` |
 | Last push | **hackerrank-orchestrate-december26, 1h ago** | repos sorted by `pushed_at` |
-| Fresh builds | hackerrank-orchestrate-december26 · Sovereign · vincenzo-afk | last 3 pushes |
+| Fresh builds | hackerrank-orchestrate-december26 · vincenzo-afk · Sovereign | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🐍 NOW PLAYING: SNAKE RUN** — fueled by **4,013 real contributions** across **206 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
+**🐍 NOW PLAYING: SNAKE RUN** — fueled by **4,040 real contributions** across **206 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ███████████████░░░░░░░  68%  (13,715 XP)
+XP  ███████████████░░░░░░░  69%  (13,742 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,231 ......... +2 XP each
 FOLLOWERS ×142 ....... +5 XP each
-GRIND ×4,013 .... +1 XP each
+GRIND ×4,040 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — hackerrank-orchestrate-december26, Sovereign, vincenzo-afk in active development
+└── Building systems instead of demos — hackerrank-orchestrate-december26, vincenzo-afk, Sovereign in active development
 ```
 <!-- /OS:lore -->
 
