@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (VantaDNS pushed 3m ago)
+STATUS ............ ● BUILDING (beamdesk-portal pushed 1h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -52,7 +52,7 @@ EXPERIMENTAL ...... Speech / Multimodal / Blockchain identity
 [![skill tree — click for loadout](assets/skill-tree.svg)](#-loadout)
 
 <!-- OS:skill-mix -->
-Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 · JavaScript 27 · Python 26 · Kotlin 3 · Rust 3 · HTML 3 · Java 2 · CSS 2 · Dart 2** — 113 public repos. Language counts describe the repos, not skill claims.
+Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Java 2 · Rust 2 · CSS 2 · Dart 2** — 113 public repos. Language counts describe the repos, not skill claims.
 <!-- /OS:skill-mix -->
 
 ---
@@ -64,12 +64,12 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 �
 | Metric | Live value (2026-12-15) | Source |
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
-| Stars earned | **3,233** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,057** | public contribution graph (parsed, no auth) |
+| Stars earned | **3,234** | sum of `stargazers_count` over all repos |
+| Contributions (1y) | **4,108** | public contribution graph (parsed, no auth) |
 | Followers / Following | **141 / 114** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **VantaDNS, 3m ago** | repos sorted by `pushed_at` |
-| Fresh builds | VantaDNS · vincenzo-afk · Pod | last 3 pushes |
+| Last push | **beamdesk-portal, 1h ago** | repos sorted by `pushed_at` |
+| Fresh builds | beamdesk-portal · Atmosphere · VantaDNS | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🐍 NOW PLAYING: SNAKE RUN** — fueled by **4,057 real contributions** across **206 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
+**🐍 NOW PLAYING: SNAKE RUN** — fueled by **4,108 real contributions** across **206 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ███████████████░░░░░░░  70%  (13,758 XP)
+XP  ████████████████░░░░░░  72%  (13,811 XP)
 
 REPOS ×113 ............ +20 XP each
-STARS ×3,233 ......... +2 XP each
+STARS ×3,234 ......... +2 XP each
 FOLLOWERS ×141 ....... +5 XP each
-GRIND ×4,057 .... +1 XP each
+GRIND ×4,108 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — VantaDNS, vincenzo-afk, Pod in active development
+└── Building systems instead of demos — beamdesk-portal, Atmosphere, VantaDNS in active development
 ```
 <!-- /OS:lore -->
 
