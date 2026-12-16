@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 1h ago)
+STATUS ............ ● BUILDING (browserbrain pushed 4h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -64,12 +64,12 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 �
 | Metric | Live value (2026-12-16) | Source |
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
-| Stars earned | **3,235** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,110** | public contribution graph (parsed, no auth) |
+| Stars earned | **3,234** | sum of `stargazers_count` over all repos |
+| Contributions (1y) | **4,111** | public contribution graph (parsed, no auth) |
 | Followers / Following | **141 / 114** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 1h ago** | repos sorted by `pushed_at` |
-| Fresh builds | vincenzo-afk · beamdesk-portal · Atmosphere | last 3 pushes |
+| Last push | **browserbrain, 4h ago** | repos sorted by `pushed_at` |
+| Fresh builds | browserbrain · vincenzo-afk · beamdesk-portal | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -88,9 +88,9 @@ Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is un
 | 004 | **NOVA-exe** — Local-first desktop AI agent platform. Most recently pushed repo — under active construction. | ● BUILDING | [vincenzo-afk/NOVA-exe](https://github.com/vincenzo-afk/NOVA-exe) · 23★ · 2mo ago |
 | 005 | **Kernel-One** — Industrial AI operating environment — every AI action controlled, auditable, permission-aware. | ● BUILDING | [vincenzo-afk/Kernel-One](https://github.com/vincenzo-afk/Kernel-One) · 23★ · 2mo ago |
 | 006 | **CypherID** — Blockchain-based secure platform for identity, access control, and digital asset management. | ● BUILDING | [vincenzo-afk/CypherID](https://github.com/vincenzo-afk/CypherID) · 27★ · 1mo ago |
-| 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 48★ · 3mo ago |
+| 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 47★ · 3mo ago |
 | 008 | **PrivatePulse-AI** — RAG-powered confidential document intelligence with grounded, cited answers. Hackathon-built. | ● OPERATIONAL | [vincenzo-afk/PrivatePulse-AI](https://github.com/vincenzo-afk/PrivatePulse-AI) · 40★ · 2mo ago |
-| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 2mo ago |
+| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 4h ago |
 
 Progress bars are manual build estimates; stars + last-push are live from the API. Edit `data/projects.json` to change the manifest.
 <!-- /OS:missions-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🐍 NOW PLAYING: SNAKE RUN** — fueled by **4,110 real contributions** across **207 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
+**🐍 NOW PLAYING: SNAKE RUN** — fueled by **4,111 real contributions** across **207 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **👾 PAC-MAN**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ████████████████░░░░░░  72%  (13,815 XP)
+XP  ████████████████░░░░░░  72%  (13,814 XP)
 
 REPOS ×113 ............ +20 XP each
-STARS ×3,235 ......... +2 XP each
+STARS ×3,234 ......... +2 XP each
 FOLLOWERS ×141 ....... +5 XP each
-GRIND ×4,110 .... +1 XP each
+GRIND ×4,111 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
-13:32  starred hackerrank-orchestrate-december26
-15:08  release activity in CC-GENERATOR
-13:43  starred CC-GENERATOR
-14:21  release activity in VantaDNS
-13:07  assigned PR #3 in VantaDNS
-13:07  assigned PR #3 in VantaDNS
-13:07  opened PR #3 in VantaDNS
+19:16  pushed to VantaDNS
+17:46  pushed to Pod
+19:36  pushed to VantaDNS
+18:02  pushed to hackerrank-orchestrate-december26
+18:54  pushed to VantaDNS
+18:41  pushed to VantaDNS
+11:35  pushed to DropLink
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — vincenzo-afk, beamdesk-portal, Atmosphere in active development
+└── Building systems instead of demos — browserbrain, vincenzo-afk, beamdesk-portal in active development
 ```
 <!-- /OS:lore -->
 
@@ -302,13 +302,13 @@ Top repositories by stars (live, 2026-12-16) — click any row to warp in:
 
 | Repo | ★ | Lang | Last push |
 |---|---|---|---|
-| [WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) | 48 | Python | Aug 23 |
+| [WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) | 47 | Python | Aug 23 |
 | [NOVA](https://github.com/vincenzo-afk/NOVA) | 44 | Python | Sep 19 |
 | [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Sep 10 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
+| [browserbrain](https://github.com/vincenzo-afk/browserbrain) | 40 | TypeScript | Dec 16 |
 | [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 16 |
-| [xithsense](https://github.com/vincenzo-afk/xithsense) | 40 | Python | Nov 05 |
 <!-- /OS:top-repos -->
 
 <details>
