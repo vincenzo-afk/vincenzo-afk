@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-16T19:13:30.209Z",
-  "day": "2026-12-16",
+  "checkedAt": "2026-12-17T15:30:34.570Z",
+  "day": "2026-12-17",
   "blog": {
     "url": "https://vincenzo-afk.vercel.app/",
     "ok": true,
     "http": 200,
-    "ms": 249,
+    "ms": 198,
     "error": null
   },
   "summary": {
@@ -24,7 +24,7 @@
       "lastPush": "2026-09-03",
       "openIssues": 1,
       "archived": false,
-      "ms": 407,
+      "ms": 349,
       "note": null
     },
     {
@@ -36,7 +36,7 @@
       "lastPush": "2026-11-02",
       "openIssues": 1,
       "archived": false,
-      "ms": 285,
+      "ms": 338,
       "note": null
     },
     {
@@ -48,7 +48,7 @@
       "lastPush": "2026-08-26",
       "openIssues": 0,
       "archived": false,
-      "ms": 607,
+      "ms": 372,
       "note": null
     },
     {
@@ -60,7 +60,7 @@
       "lastPush": "2026-10-03",
       "openIssues": 1,
       "archived": false,
-      "ms": 335,
+      "ms": 319,
       "note": null
     },
     {
@@ -72,7 +72,7 @@
       "lastPush": "2026-09-18",
       "openIssues": 0,
       "archived": false,
-      "ms": 348,
+      "ms": 362,
       "note": null
     },
     {
@@ -84,7 +84,7 @@
       "lastPush": "2026-10-18",
       "openIssues": 1,
       "archived": false,
-      "ms": 264,
+      "ms": 511,
       "note": null
     },
     {
@@ -92,11 +92,11 @@
       "repo": "vincenzo-afk/WIFI-based-human-presence-detection-system",
       "ok": true,
       "http": 200,
-      "stars": 47,
+      "stars": 46,
       "lastPush": "2026-08-23",
       "openIssues": 0,
       "archived": false,
-      "ms": 357,
+      "ms": 298,
       "note": null
     },
     {
@@ -108,7 +108,7 @@
       "lastPush": "2026-09-19",
       "openIssues": 2,
       "archived": false,
-      "ms": 256,
+      "ms": 452,
       "note": null
     },
     {
@@ -120,7 +120,7 @@
       "lastPush": "2026-12-16",
       "openIssues": 1,
       "archived": false,
-      "ms": 304,
+      "ms": 280,
       "note": null
     }
   ]
