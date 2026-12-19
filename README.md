@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (Intelis-Agent pushed 2m ago)
+STATUS ............ ● BUILDING (vincenzo-afk pushed 1h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,235** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,256** | public contribution graph (parsed, no auth) |
-| Followers / Following | **140 / 114** | user profile |
+| Contributions (1y) | **4,259** | public contribution graph (parsed, no auth) |
+| Followers / Following | **141 / 114** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **Intelis-Agent, 2m ago** | repos sorted by `pushed_at` |
-| Fresh builds | Intelis-Agent · exam_corrector1 · DropLink | last 3 pushes |
+| Last push | **vincenzo-afk, 1h ago** | repos sorted by `pushed_at` |
+| Fresh builds | vincenzo-afk · Intelis-Agent · exam_corrector1 | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**👾 NOW PLAYING: PAC-MAN** — fueled by **4,256 real contributions** across **210 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🏎️ CODE RACING**. The game changes; the grind data never lies.
+**👾 NOW PLAYING: PAC-MAN** — fueled by **4,259 real contributions** across **210 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🏎️ CODE RACING**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  █████████████████░░░░░  78%  (13,956 XP)
+XP  █████████████████░░░░░  78%  (13,964 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,235 ......... +2 XP each
-FOLLOWERS ×140 ....... +5 XP each
-GRIND ×4,256 .... +1 XP each
+FOLLOWERS ×141 ....... +5 XP each
+GRIND ×4,259 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — Intelis-Agent, exam_corrector1, DropLink in active development
+└── Building systems instead of demos — vincenzo-afk, Intelis-Agent, exam_corrector1 in active development
 ```
 <!-- /OS:lore -->
 
