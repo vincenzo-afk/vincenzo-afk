@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (Sovereign pushed 10m ago)
+STATUS ............ ● BUILDING (Intelis-Agent pushed 2m ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -52,7 +52,7 @@ EXPERIMENTAL ...... Speech / Multimodal / Blockchain identity
 [![skill tree — click for loadout](assets/skill-tree.svg)](#-loadout)
 
 <!-- OS:skill-mix -->
-Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Java 2 · Rust 2 · CSS 2 · Dart 2** — 113 public repos. Language counts describe the repos, not skill claims.
+Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Java 2 · Rust 2 · CSS 2 · Dart 2** — 113 public repos. Language counts describe the repos, not skill claims.
 <!-- /OS:skill-mix -->
 
 ---
@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 31 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,235** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,166** | public contribution graph (parsed, no auth) |
+| Contributions (1y) | **4,256** | public contribution graph (parsed, no auth) |
 | Followers / Following | **140 / 114** | user profile |
 | Forks | **27** | sum of `forks_count` |
-| Last push | **Sovereign, 10m ago** | repos sorted by `pushed_at` |
-| Fresh builds | Sovereign · vincenzo-afk · vanta | last 3 pushes |
+| Last push | **Intelis-Agent, 2m ago** | repos sorted by `pushed_at` |
+| Fresh builds | Intelis-Agent · exam_corrector1 · DropLink | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -90,7 +90,7 @@ Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is un
 | 006 | **CypherID** — Blockchain-based secure platform for identity, access control, and digital asset management. | ● BUILDING | [vincenzo-afk/CypherID](https://github.com/vincenzo-afk/CypherID) · 27★ · 2mo ago |
 | 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 46★ · 3mo ago |
 | 008 | **PrivatePulse-AI** — RAG-powered confidential document intelligence with grounded, cited answers. Hackathon-built. | ● OPERATIONAL | [vincenzo-afk/PrivatePulse-AI](https://github.com/vincenzo-afk/PrivatePulse-AI) · 40★ · 3mo ago |
-| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 2d ago |
+| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 3d ago |
 
 Progress bars are manual build estimates; stars + last-push are live from the API. Edit `data/projects.json` to change the manifest.
 <!-- /OS:missions-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**👾 NOW PLAYING: PAC-MAN** — fueled by **4,166 real contributions** across **210 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🏎️ CODE RACING**. The game changes; the grind data never lies.
+**👾 NOW PLAYING: PAC-MAN** — fueled by **4,256 real contributions** across **210 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🏎️ CODE RACING**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ████████████████░░░░░░  74%  (13,866 XP)
+XP  █████████████████░░░░░  78%  (13,956 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,235 ......... +2 XP each
 FOLLOWERS ×140 ....... +5 XP each
-GRIND ×4,166 .... +1 XP each
+GRIND ×4,256 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
+10:21  merged PR #1 in gayathiri06sridhar/exam_corrector1
+10:20  opened PR #1 in gayathiri06sridhar/exam_corrector1
+21:22  pushed to OpenAgentNet
 18:15  pushed to OpenAgentNet
 18:22  pushed to OpenAgentNet
 18:05  pushed to OpenAgentNet
 17:49  pushed to OpenAgentNet
-14:33  pushed to beamdesk-portal
-12:38  pushed to VantaDNS
-12:38  pushed to VantaDNS
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — Sovereign, vincenzo-afk, vanta in active development
+└── Building systems instead of demos — Intelis-Agent, exam_corrector1, DropLink in active development
 ```
 <!-- /OS:lore -->
 
