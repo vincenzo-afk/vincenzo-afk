@@ -7,8 +7,8 @@
   "stars": 3235,
   "forks": 27,
   "langs": {
-    "Python": 26,
     "JavaScript": 28,
+    "Python": 26,
     "TypeScript": 32,
     "Java": 2,
     "Kotlin": 3,
@@ -18,13 +18,8 @@
     "HTML": 3
   },
   "cal": {
-    "total": 4280,
+    "total": 4281,
     "days": [
-      {
-        "d": "2025-12-14",
-        "l": 0,
-        "c": 0
-      },
       {
         "d": "2025-12-21",
         "l": 0,
@@ -286,7 +281,7 @@
         "c": 26
       },
       {
-        "d": "2025-12-15",
+        "d": "2026-12-20",
         "l": 0,
         "c": 0
       },
@@ -551,11 +546,6 @@
         "c": 15
       },
       {
-        "d": "2025-12-16",
-        "l": 0,
-        "c": 0
-      },
-      {
         "d": "2025-12-23",
         "l": 1,
         "c": 1
@@ -814,11 +804,6 @@
         "d": "2026-12-15",
         "l": 2,
         "c": 55
-      },
-      {
-        "d": "2025-12-17",
-        "l": 0,
-        "c": 0
       },
       {
         "d": "2025-12-24",
@@ -1081,11 +1066,6 @@
         "c": 17
       },
       {
-        "d": "2025-12-18",
-        "l": 1,
-        "c": 3
-      },
-      {
         "d": "2025-12-25",
         "l": 0,
         "c": 0
@@ -1344,11 +1324,6 @@
         "d": "2026-12-17",
         "l": 1,
         "c": 6
-      },
-      {
-        "d": "2025-12-19",
-        "l": 0,
-        "c": 0
       },
       {
         "d": "2025-12-26",
@@ -1611,11 +1586,6 @@
         "c": 10
       },
       {
-        "d": "2025-12-20",
-        "l": 0,
-        "c": 0
-      },
-      {
         "d": "2025-12-27",
         "l": 0,
         "c": 0
@@ -1873,7 +1843,7 @@
       {
         "d": "2026-12-19",
         "l": 4,
-        "c": 139
+        "c": 140
       }
     ]
   },
@@ -1914,30 +1884,30 @@
       "pushed": "2026-09-03T09:44:51Z"
     },
     {
+      "name": "vincenzo-afk",
+      "stars": 40,
+      "forks": 0,
+      "lang": "JavaScript",
+      "pushed": "2026-12-19T20:58:29Z"
+    },
+    {
       "name": "OpenAgentNet",
       "stars": 40,
       "forks": 0,
       "lang": "Python",
       "pushed": "2026-12-19T17:44:26Z"
-    },
-    {
-      "name": "vincenzo-afk",
-      "stars": 40,
-      "forks": 0,
-      "lang": "JavaScript",
-      "pushed": "2026-12-19T16:46:48Z"
     }
   ],
   "fresh": [
     {
+      "name": "vincenzo-afk",
+      "pushed": "2026-12-19T20:58:29Z",
+      "lang": "JavaScript"
+    },
+    {
       "name": "OpenAgentNet",
       "pushed": "2026-12-19T17:44:26Z",
       "lang": "Python"
-    },
-    {
-      "name": "vincenzo-afk",
-      "pushed": "2026-12-19T16:46:48Z",
-      "lang": "JavaScript"
     },
     {
       "name": "Intelis-Agent",
@@ -1955,13 +1925,29 @@
       "lang": "JavaScript"
     }
   ],
-  "lastPush": "2026-12-19T17:44:26Z",
-  "fetchedAt": "2026-12-19T20:58:27.032Z",
+  "lastPush": "2026-12-19T20:58:29Z",
+  "fetchedAt": "2026-12-20T04:03:53.441Z",
   "live": true,
-  "xp": 13985,
+  "xp": 13986,
   "level": 10,
   "xpPct": 79,
   "transmissions": [
+    {
+      "t": "22:06",
+      "text": "pushed to vanta"
+    },
+    {
+      "t": "21:10",
+      "text": "pushed to OpenAgentNet"
+    },
+    {
+      "t": "10:21",
+      "text": "pushed to gayathiri06sridhar/exam_corrector1"
+    },
+    {
+      "t": "21:16",
+      "text": "pushed to OpenAgentNet"
+    },
     {
       "t": "20:43",
       "text": "pushed to OpenAgentNet"
@@ -1973,22 +1959,6 @@
     {
       "t": "05:53",
       "text": "pushed to Sovereign"
-    },
-    {
-      "t": "05:53",
-      "text": "pushed to Sovereign"
-    },
-    {
-      "t": "05:53",
-      "text": "pushed to Sovereign"
-    },
-    {
-      "t": "04:48",
-      "text": "pushed to Sovereign"
-    },
-    {
-      "t": "17:44",
-      "text": "merged PR #10 in OpenAgentNet"
     }
   ]
 }
