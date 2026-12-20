@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 1h ago)
+STATUS ............ ● BUILDING (vincenzo-afk pushed 4h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -65,10 +65,10 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,235** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,286** | public contribution graph (parsed, no auth) |
+| Contributions (1y) | **4,287** | public contribution graph (parsed, no auth) |
 | Followers / Following | **141 / 114** | user profile |
 | Forks | **28** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 1h ago** | repos sorted by `pushed_at` |
+| Last push | **vincenzo-afk, 4h ago** | repos sorted by `pushed_at` |
 | Fresh builds | vincenzo-afk · OpenAgentNet · Intelis-Agent | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**👾 NOW PLAYING: PAC-MAN** — fueled by **4,286 real contributions** across **210 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🏎️ CODE RACING**. The game changes; the grind data never lies.
+**👾 NOW PLAYING: PAC-MAN** — fueled by **4,287 real contributions** across **210 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🏎️ CODE RACING**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  █████████████████░░░░░  79%  (14,001 XP)
+XP  █████████████████░░░░░  79%  (14,002 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,235 ......... +2 XP each
 FOLLOWERS ×141 ....... +5 XP each
-GRIND ×4,286 .... +1 XP each
+GRIND ×4,287 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
-11:23  pushed to Intelis-Agent
-10:55  pushed to Intelis-Agent
-10:38  pushed to Intelis-Agent
-11:06  pushed to Intelis-Agent
-10:09  pushed to Intelis-Agent
+05:02  pushed to Sovereign
+04:49  pushed to Sovereign
+04:49  pushed to Sovereign
+04:49  pushed to Sovereign
+04:48  pushed to Sovereign
+06:34  pushed to Sovereign
 06:05  pushed to Sovereign
-05:53  pushed to Sovereign
 ```
 <!-- /OS:transmissions -->
 
