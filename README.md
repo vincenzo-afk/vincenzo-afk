@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (AgentWeb pushed 1m ago)
+STATUS ............ ● BUILDING (GHOSTHUB pushed 5m ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -52,7 +52,7 @@ EXPERIMENTAL ...... Speech / Multimodal / Blockchain identity
 [![skill tree — click for loadout](assets/skill-tree.svg)](#-loadout)
 
 <!-- OS:skill-mix -->
-Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Java 2 · Rust 2 · CSS 2 · Dart 2** — 113 public repos. Language counts describe the repos, not skill claims.
+Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Dart 2 · Java 2 · Rust 2 · CSS 2** — 113 public repos. Language counts describe the repos, not skill claims.
 <!-- /OS:skill-mix -->
 
 ---
@@ -64,12 +64,12 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 | Metric | Live value (2026-12-25) | Source |
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
-| Stars earned | **3,236** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,354** | public contribution graph (parsed, no auth) |
-| Followers / Following | **155 / 127** | user profile |
+| Stars earned | **3,237** | sum of `stargazers_count` over all repos |
+| Contributions (1y) | **4,406** | public contribution graph (parsed, no auth) |
+| Followers / Following | **155 / 135** | user profile |
 | Forks | **30** | sum of `forks_count` |
-| Last push | **AgentWeb, 1m ago** | repos sorted by `pushed_at` |
-| Fresh builds | AgentWeb · OpenAgentNet · MAYA | last 3 pushes |
+| Last push | **GHOSTHUB, 5m ago** | repos sorted by `pushed_at` |
+| Fresh builds | GHOSTHUB · OpenAgentNet · Developer-OS | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,354 real contributions** across **215 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
+**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,406 real contributions** across **215 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ███████████████████░░░  86%  (14,161 XP)
+XP  ███████████████████░░░  88%  (14,215 XP)
 
 REPOS ×113 ............ +20 XP each
-STARS ×3,236 ......... +2 XP each
+STARS ×3,237 ......... +2 XP each
 FOLLOWERS ×155 ....... +5 XP each
-GRIND ×4,354 .... +1 XP each
+GRIND ×4,406 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
-13:06  opened PR #16 in OpenAgentNet
-09:01  pushed to AgentWeb
-11:31  merged PR #15 in OpenAgentNet
-11:20  opened PR #15 in OpenAgentNet
-10:06  merged PR #14 in OpenAgentNet
-09:44  opened PR #14 in OpenAgentNet
-09:28  merged PR #13 in OpenAgentNet
+22:28  merged PR #27 in OpenAgentNet
+22:20  release activity in GHOSTHUB
+22:15  opened PR #27 in OpenAgentNet
+22:07  merged PR #3 in Developer-OS
+21:58  opened PR #3 in Developer-OS
+07:01  pushed to OpenAgentNet
+21:37  merged PR #2 in Developer-OS
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — AgentWeb, OpenAgentNet, MAYA in active development
+└── Building systems instead of demos — GHOSTHUB, OpenAgentNet, Developer-OS in active development
 ```
 <!-- /OS:lore -->
 
@@ -308,7 +308,7 @@ Top repositories by stars (live, 2026-12-25) — click any row to warp in:
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
 | [OpenAgentNet](https://github.com/vincenzo-afk/OpenAgentNet) | 40 | Python | Dec 25 |
-| [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 25 |
+| [Lucie-AI](https://github.com/vincenzo-afk/Lucie-AI) | 40 | JavaScript | Dec 25 |
 <!-- /OS:top-repos -->
 
 <details>

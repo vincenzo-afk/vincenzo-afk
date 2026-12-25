@@ -3,10 +3,11 @@
   "created": "2025-09-19T10:45:52Z",
   "repos": 113,
   "followers": 155,
-  "following": 127,
-  "stars": 3236,
+  "following": 135,
+  "stars": 3237,
   "forks": 30,
   "langs": {
+    "Dart": 2,
     "Python": 26,
     "TypeScript": 32,
     "JavaScript": 28,
@@ -14,11 +15,10 @@
     "Kotlin": 3,
     "Rust": 2,
     "CSS": 2,
-    "Dart": 2,
     "HTML": 3
   },
   "cal": {
-    "total": 4354,
+    "total": 4406,
     "days": [
       {
         "d": "2025-12-21",
@@ -1607,8 +1607,8 @@
       },
       {
         "d": "2026-12-25",
-        "l": 2,
-        "c": 50
+        "l": 3,
+        "c": 102
       },
       {
         "d": "2025-12-27",
@@ -1913,77 +1913,77 @@
       "stars": 40,
       "forks": 0,
       "lang": "Python",
-      "pushed": "2026-12-25T13:06:14Z"
+      "pushed": "2026-12-25T22:28:26Z"
     },
     {
-      "name": "vincenzo-afk",
+      "name": "Lucie-AI",
       "stars": 40,
       "forks": 0,
       "lang": "JavaScript",
-      "pushed": "2026-12-25T05:51:04Z"
+      "pushed": "2026-12-25T18:53:51Z"
     }
   ],
   "fresh": [
     {
-      "name": "AgentWeb",
-      "pushed": "2026-12-25T13:15:15Z",
-      "lang": "Python"
+      "name": "GHOSTHUB",
+      "pushed": "2026-12-25T22:28:57Z",
+      "lang": "Dart"
     },
     {
       "name": "OpenAgentNet",
-      "pushed": "2026-12-25T13:06:14Z",
+      "pushed": "2026-12-25T22:28:26Z",
       "lang": "Python"
     },
     {
-      "name": "MAYA",
-      "pushed": "2026-12-25T13:01:37Z",
+      "name": "Developer-OS",
+      "pushed": "2026-12-25T22:07:45Z",
       "lang": "TypeScript"
     },
     {
-      "name": "vincenzo-afk",
-      "pushed": "2026-12-25T05:51:04Z",
+      "name": "ReconGPT",
+      "pushed": "2026-12-25T19:15:41Z",
+      "lang": "TypeScript"
+    },
+    {
+      "name": "Lucie-AI",
+      "pushed": "2026-12-25T18:53:51Z",
       "lang": "JavaScript"
-    },
-    {
-      "name": "Intelis-Agent",
-      "pushed": "2026-12-19T11:43:27Z",
-      "lang": "TypeScript"
     }
   ],
-  "lastPush": "2026-12-25T13:15:15Z",
-  "fetchedAt": "2026-12-25T13:16:44.543Z",
+  "lastPush": "2026-12-25T22:28:57Z",
+  "fetchedAt": "2026-12-25T22:34:14.968Z",
   "live": true,
-  "xp": 14161,
+  "xp": 14215,
   "level": 10,
-  "xpPct": 86,
+  "xpPct": 88,
   "transmissions": [
     {
-      "t": "13:06",
-      "text": "opened PR #16 in OpenAgentNet"
+      "t": "22:28",
+      "text": "merged PR #27 in OpenAgentNet"
     },
     {
-      "t": "09:01",
-      "text": "pushed to AgentWeb"
+      "t": "22:20",
+      "text": "release activity in GHOSTHUB"
     },
     {
-      "t": "11:31",
-      "text": "merged PR #15 in OpenAgentNet"
+      "t": "22:15",
+      "text": "opened PR #27 in OpenAgentNet"
     },
     {
-      "t": "11:20",
-      "text": "opened PR #15 in OpenAgentNet"
+      "t": "22:07",
+      "text": "merged PR #3 in Developer-OS"
     },
     {
-      "t": "10:06",
-      "text": "merged PR #14 in OpenAgentNet"
+      "t": "21:58",
+      "text": "opened PR #3 in Developer-OS"
     },
     {
-      "t": "09:44",
-      "text": "opened PR #14 in OpenAgentNet"
+      "t": "07:01",
+      "text": "pushed to OpenAgentNet"
     },
     {
-      "t": "09:28",
-      "text": "merged PR #13 in OpenAgentNet"
+      "t": "21:37",
+      "text": "merged PR #2 in Developer-OS"
     }
   ]
 }
