@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 33m ago)
+STATUS ............ ● BUILDING (AgentWeb pushed 1m ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,236** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,305** | public contribution graph (parsed, no auth) |
-| Followers / Following | **147 / 114** | user profile |
+| Contributions (1y) | **4,354** | public contribution graph (parsed, no auth) |
+| Followers / Following | **155 / 127** | user profile |
 | Forks | **30** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 33m ago** | repos sorted by `pushed_at` |
-| Fresh builds | vincenzo-afk · OpenAgentNet · Intelis-Agent | last 3 pushes |
+| Last push | **AgentWeb, 1m ago** | repos sorted by `pushed_at` |
+| Fresh builds | AgentWeb · OpenAgentNet · MAYA | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -90,7 +90,7 @@ Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is un
 | 006 | **CypherID** — Blockchain-based secure platform for identity, access control, and digital asset management. | ● BUILDING | [vincenzo-afk/CypherID](https://github.com/vincenzo-afk/CypherID) · 27★ · 2mo ago |
 | 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 46★ · 4mo ago |
 | 008 | **PrivatePulse-AI** — RAG-powered confidential document intelligence with grounded, cited answers. Hackathon-built. | ● OPERATIONAL | [vincenzo-afk/PrivatePulse-AI](https://github.com/vincenzo-afk/PrivatePulse-AI) · 40★ · 3mo ago |
-| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 8d ago |
+| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 9d ago |
 
 Progress bars are manual build estimates; stars + last-push are live from the API. Edit `data/projects.json` to change the manifest.
 <!-- /OS:missions-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,305 real contributions** across **215 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
+**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,354 real contributions** across **215 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ██████████████████░░░░  82%  (14,072 XP)
+XP  ███████████████████░░░  86%  (14,161 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,236 ......... +2 XP each
-FOLLOWERS ×147 ....... +5 XP each
-GRIND ×4,305 .... +1 XP each
+FOLLOWERS ×155 ....... +5 XP each
+GRIND ×4,354 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
-11:36  pushed to Intelis-Agent
-22:00  pushed to vanta
-20:10  pushed to OpenAgentNet
-17:44  pushed to OpenAgentNet
-11:17  pushed to Intelis-Agent
-19:45  pushed to OpenAgentNet
-19:24  pushed to OpenAgentNet
+13:06  opened PR #16 in OpenAgentNet
+09:01  pushed to AgentWeb
+11:31  merged PR #15 in OpenAgentNet
+11:20  opened PR #15 in OpenAgentNet
+10:06  merged PR #14 in OpenAgentNet
+09:44  opened PR #14 in OpenAgentNet
+09:28  merged PR #13 in OpenAgentNet
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — vincenzo-afk, OpenAgentNet, Intelis-Agent in active development
+└── Building systems instead of demos — AgentWeb, OpenAgentNet, MAYA in active development
 ```
 <!-- /OS:lore -->
 
@@ -307,8 +307,8 @@ Top repositories by stars (live, 2026-12-25) — click any row to warp in:
 | [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Sep 10 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
+| [OpenAgentNet](https://github.com/vincenzo-afk/OpenAgentNet) | 40 | Python | Dec 25 |
 | [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 25 |
-| [OpenAgentNet](https://github.com/vincenzo-afk/OpenAgentNet) | 40 | Python | Dec 19 |
 <!-- /OS:top-repos -->
 
 <details>

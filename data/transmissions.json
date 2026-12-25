@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-25T05:51:01.698Z",
+  "updated": "2026-12-25T13:16:44.543Z",
   "items": [
     {
-      "t": "11:36",
-      "text": "pushed to Intelis-Agent"
+      "t": "13:06",
+      "text": "opened PR #16 in OpenAgentNet"
     },
     {
-      "t": "22:00",
-      "text": "pushed to vanta"
+      "t": "09:01",
+      "text": "pushed to AgentWeb"
     },
     {
-      "t": "20:10",
-      "text": "pushed to OpenAgentNet"
+      "t": "11:31",
+      "text": "merged PR #15 in OpenAgentNet"
     },
     {
-      "t": "17:44",
-      "text": "pushed to OpenAgentNet"
+      "t": "11:20",
+      "text": "opened PR #15 in OpenAgentNet"
     },
     {
-      "t": "11:17",
-      "text": "pushed to Intelis-Agent"
+      "t": "10:06",
+      "text": "merged PR #14 in OpenAgentNet"
     },
     {
-      "t": "19:45",
-      "text": "pushed to OpenAgentNet"
+      "t": "09:44",
+      "text": "opened PR #14 in OpenAgentNet"
     },
     {
-      "t": "19:24",
-      "text": "pushed to OpenAgentNet"
+      "t": "09:28",
+      "text": "merged PR #13 in OpenAgentNet"
     }
   ]
 }

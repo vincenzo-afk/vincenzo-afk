@@ -2,14 +2,14 @@
   "name": "BHARANI KUMAR S",
   "created": "2025-09-19T10:45:52Z",
   "repos": 113,
-  "followers": 147,
-  "following": 114,
+  "followers": 155,
+  "following": 127,
   "stars": 3236,
   "forks": 30,
   "langs": {
-    "JavaScript": 28,
     "Python": 26,
     "TypeScript": 32,
+    "JavaScript": 28,
     "Java": 2,
     "Kotlin": 3,
     "Rust": 2,
@@ -18,7 +18,7 @@
     "HTML": 3
   },
   "cal": {
-    "total": 4305,
+    "total": 4354,
     "days": [
       {
         "d": "2025-12-21",
@@ -1607,8 +1607,8 @@
       },
       {
         "d": "2026-12-25",
-        "l": 1,
-        "c": 1
+        "l": 2,
+        "c": 50
       },
       {
         "d": "2025-12-27",
@@ -1909,81 +1909,81 @@
       "pushed": "2026-09-03T09:44:51Z"
     },
     {
-      "name": "vincenzo-afk",
-      "stars": 40,
-      "forks": 0,
-      "lang": "JavaScript",
-      "pushed": "2026-12-25T05:17:40Z"
-    },
-    {
       "name": "OpenAgentNet",
       "stars": 40,
       "forks": 0,
       "lang": "Python",
-      "pushed": "2026-12-19T17:44:26Z"
+      "pushed": "2026-12-25T13:06:14Z"
+    },
+    {
+      "name": "vincenzo-afk",
+      "stars": 40,
+      "forks": 0,
+      "lang": "JavaScript",
+      "pushed": "2026-12-25T05:51:04Z"
     }
   ],
   "fresh": [
     {
-      "name": "vincenzo-afk",
-      "pushed": "2026-12-25T05:17:40Z",
-      "lang": "JavaScript"
+      "name": "AgentWeb",
+      "pushed": "2026-12-25T13:15:15Z",
+      "lang": "Python"
     },
     {
       "name": "OpenAgentNet",
-      "pushed": "2026-12-19T17:44:26Z",
+      "pushed": "2026-12-25T13:06:14Z",
       "lang": "Python"
+    },
+    {
+      "name": "MAYA",
+      "pushed": "2026-12-25T13:01:37Z",
+      "lang": "TypeScript"
+    },
+    {
+      "name": "vincenzo-afk",
+      "pushed": "2026-12-25T05:51:04Z",
+      "lang": "JavaScript"
     },
     {
       "name": "Intelis-Agent",
       "pushed": "2026-12-19T11:43:27Z",
       "lang": "TypeScript"
-    },
-    {
-      "name": "exam_corrector1",
-      "pushed": "2026-12-19T10:49:55Z",
-      "lang": "TypeScript"
-    },
-    {
-      "name": "DropLink",
-      "pushed": "2026-12-19T06:52:29Z",
-      "lang": "JavaScript"
     }
   ],
-  "lastPush": "2026-12-25T05:17:40Z",
-  "fetchedAt": "2026-12-25T05:51:01.698Z",
+  "lastPush": "2026-12-25T13:15:15Z",
+  "fetchedAt": "2026-12-25T13:16:44.543Z",
   "live": true,
-  "xp": 14072,
+  "xp": 14161,
   "level": 10,
-  "xpPct": 82,
+  "xpPct": 86,
   "transmissions": [
     {
-      "t": "11:36",
-      "text": "pushed to Intelis-Agent"
+      "t": "13:06",
+      "text": "opened PR #16 in OpenAgentNet"
     },
     {
-      "t": "22:00",
-      "text": "pushed to vanta"
+      "t": "09:01",
+      "text": "pushed to AgentWeb"
     },
     {
-      "t": "20:10",
-      "text": "pushed to OpenAgentNet"
+      "t": "11:31",
+      "text": "merged PR #15 in OpenAgentNet"
     },
     {
-      "t": "17:44",
-      "text": "pushed to OpenAgentNet"
+      "t": "11:20",
+      "text": "opened PR #15 in OpenAgentNet"
     },
     {
-      "t": "11:17",
-      "text": "pushed to Intelis-Agent"
+      "t": "10:06",
+      "text": "merged PR #14 in OpenAgentNet"
     },
     {
-      "t": "19:45",
-      "text": "pushed to OpenAgentNet"
+      "t": "09:44",
+      "text": "opened PR #14 in OpenAgentNet"
     },
     {
-      "t": "19:24",
-      "text": "pushed to OpenAgentNet"
+      "t": "09:28",
+      "text": "merged PR #13 in OpenAgentNet"
     }
   ]
 }
