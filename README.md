@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (OpenAgentNet pushed 5h ago)
+STATUS ............ ● BUILDING (vincenzo-afk pushed 28m ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,238** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,538** | public contribution graph (parsed, no auth) |
-| Followers / Following | **155 / 134** | user profile |
+| Contributions (1y) | **4,539** | public contribution graph (parsed, no auth) |
+| Followers / Following | **156 / 134** | user profile |
 | Forks | **30** | sum of `forks_count` |
-| Last push | **OpenAgentNet, 5h ago** | repos sorted by `pushed_at` |
-| Fresh builds | OpenAgentNet · GHOSTHUB · vincenzo-afk | last 3 pushes |
+| Last push | **vincenzo-afk, 28m ago** | repos sorted by `pushed_at` |
+| Fresh builds | vincenzo-afk · OpenAgentNet · GHOSTHUB | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,538 real contributions** across **216 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
+**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,539 real contributions** across **216 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 10
 
-XP  ████████████████████░░  93%  (14,349 XP)
+XP  ████████████████████░░  93%  (14,355 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,238 ......... +2 XP each
-FOLLOWERS ×155 ....... +5 XP each
-GRIND ×4,538 .... +1 XP each
+FOLLOWERS ×156 ....... +5 XP each
+GRIND ×4,539 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
+11:26  created branch in AgentWeb
 11:10  pushed to AgentWeb
 22:49  pushed to GHOSTHUB
 18:17  created branch in ReconGPT
 22:28  pushed to OpenAgentNet
 14:01  pushed to OpenAgentNet
 13:15  pushed to AgentWeb
-22:15  created branch in OpenAgentNet
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — OpenAgentNet, GHOSTHUB, vincenzo-afk in active development
+└── Building systems instead of demos — vincenzo-afk, OpenAgentNet, GHOSTHUB in active development
 ```
 <!-- /OS:lore -->
 
@@ -307,8 +307,8 @@ Top repositories by stars (live, 2026-12-26) — click any row to warp in:
 | [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Sep 10 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
+| [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 26 |
 | [OpenAgentNet](https://github.com/vincenzo-afk/OpenAgentNet) | 40 | Python | Dec 25 |
-| [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 25 |
 <!-- /OS:top-repos -->
 
 <details>
