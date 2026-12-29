@@ -7,10 +7,10 @@
   "stars": 3237,
   "forks": 31,
   "langs": {
-    "Python": 26,
-    "TypeScript": 32,
-    "Rust": 2,
     "JavaScript": 28,
+    "TypeScript": 32,
+    "Python": 26,
+    "Rust": 2,
     "Dart": 2,
     "Java": 2,
     "Kotlin": 3,
@@ -18,7 +18,7 @@
     "HTML": 3
   },
   "cal": {
-    "total": 4800,
+    "total": 4818,
     "days": [
       {
         "d": "2025-12-28",
@@ -548,7 +548,7 @@
       {
         "d": "2026-12-28",
         "l": 1,
-        "c": 44
+        "c": 60
       },
       {
         "d": "2025-12-30",
@@ -809,6 +809,11 @@
         "d": "2026-12-22",
         "l": 1,
         "c": 5
+      },
+      {
+        "d": "2026-12-29",
+        "l": 1,
+        "c": 2
       },
       {
         "d": "2025-12-31",
@@ -1889,30 +1894,35 @@
       "pushed": "2026-09-03T09:44:51Z"
     },
     {
-      "name": "InterAgent-Protocol",
+      "name": "vincenzo-afk",
+      "stars": 40,
+      "forks": 0,
+      "lang": "JavaScript",
+      "pushed": "2026-12-28T22:11:04Z"
+    },
+    {
+      "name": "Agentcove",
       "stars": 40,
       "forks": 0,
       "lang": "Python",
-      "pushed": "2026-12-28T14:30:53Z"
-    },
-    {
-      "name": "NEXUS-ENGINE",
-      "stars": 40,
-      "forks": 0,
-      "lang": "Rust",
-      "pushed": "2026-12-28T13:15:40Z"
+      "pushed": "2026-12-28T18:23:56Z"
     }
   ],
   "fresh": [
     {
-      "name": "InterAgent-Protocol",
-      "pushed": "2026-12-28T14:30:53Z",
-      "lang": "Python"
+      "name": "vincenzo-afk",
+      "pushed": "2026-12-28T22:11:04Z",
+      "lang": "JavaScript"
     },
     {
       "name": "NIGHTFALL",
-      "pushed": "2026-12-28T13:15:44Z",
+      "pushed": "2026-12-28T18:35:34Z",
       "lang": "TypeScript"
+    },
+    {
+      "name": "Agentcove",
+      "pushed": "2026-12-28T18:23:56Z",
+      "lang": "Python"
     },
     {
       "name": "NEXUS-ENGINE",
@@ -1920,50 +1930,45 @@
       "lang": "Rust"
     },
     {
-      "name": "vincenzo-afk",
-      "pushed": "2026-12-28T06:10:22Z",
-      "lang": "JavaScript"
-    },
-    {
       "name": "GHOSTHUB",
       "pushed": "2026-12-26T08:24:56Z",
       "lang": "Dart"
     }
   ],
-  "lastPush": "2026-12-28T14:30:53Z",
-  "fetchedAt": "2026-12-28T15:50:28.757Z",
+  "lastPush": "2026-12-28T22:11:04Z",
+  "fetchedAt": "2026-12-29T01:33:53.380Z",
   "live": true,
-  "xp": 14649,
+  "xp": 14667,
   "level": 11,
   "xpPct": 5,
   "transmissions": [
     {
-      "t": "14:30",
-      "text": "pushed to InterAgent-Protocol"
+      "t": "17:37",
+      "text": "pushed to Agentcove"
     },
     {
-      "t": "14:27",
-      "text": "pushed to InterAgent-Protocol"
+      "t": "17:20",
+      "text": "created branch in NEXUS-ENGINE"
     },
     {
-      "t": "14:30",
-      "text": "merged PR #60 in InterAgent-Protocol"
+      "t": "17:40",
+      "text": "pushed to Agentcove"
     },
     {
-      "t": "14:27",
-      "text": "merged PR #59 in InterAgent-Protocol"
+      "t": "17:40",
+      "text": "pushed to Agentcove"
     },
     {
-      "t": "13:40",
-      "text": "opened PR #60 in InterAgent-Protocol"
+      "t": "17:30",
+      "text": "pushed to NEXUS-ENGINE"
     },
     {
-      "t": "12:10",
-      "text": "created branch in InterAgent-Protocol"
+      "t": "16:53",
+      "text": "created branch in Agentcove"
     },
     {
-      "t": "13:23",
-      "text": "merged PR #58 in InterAgent-Protocol"
+      "t": "16:40",
+      "text": "pushed to Agentcove"
     }
   ]
 }
