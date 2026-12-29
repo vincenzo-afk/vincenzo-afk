@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 23m ago)
+STATUS ............ ● BUILDING (Agentcove pushed 4h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -65,11 +65,11 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,237** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,819** | public contribution graph (parsed, no auth) |
-| Followers / Following | **162 / 142** | user profile |
+| Contributions (1y) | **4,822** | public contribution graph (parsed, no auth) |
+| Followers / Following | **164 / 142** | user profile |
 | Forks | **31** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 23m ago** | repos sorted by `pushed_at` |
-| Fresh builds | vincenzo-afk · NIGHTFALL · Agentcove | last 3 pushes |
+| Last push | **Agentcove, 4h ago** | repos sorted by `pushed_at` |
+| Fresh builds | Agentcove · vincenzo-afk · NIGHTFALL | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -83,14 +83,14 @@ Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is un
 | # | Mission | Status | Live repo |
 |---|---|---|---|
 | 001 | **DEVNEXUS** — AI-powered developer command center: GitHub context, progress narratives, smart TODOs, hackathon planning. | ● OPERATIONAL | [vincenzo-afk/DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) · 41★ · 3mo ago |
-| 002 | **NEXUS-ENGINE** — Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | ● OPERATIONAL | [vincenzo-afk/NEXUS-ENGINE](https://github.com/vincenzo-afk/NEXUS-ENGINE) · 40★ · 17h ago |
+| 002 | **NEXUS-ENGINE** — Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | ● OPERATIONAL | [vincenzo-afk/NEXUS-ENGINE](https://github.com/vincenzo-afk/NEXUS-ENGINE) · 40★ · yesterday |
 | 003 | **Zen-2** — 124M-parameter decoder-only LLM from scratch — RoPE, RMSNorm, SwiGLU, GQA, KV Cache, BPE. | ● RESEARCH | [vincenzo-afk/Zen-2](https://github.com/vincenzo-afk/Zen-2) · 38★ · 4mo ago |
 | 004 | **NOVA-exe** — Local-first desktop AI agent platform. Most recently pushed repo — under active construction. | ● BUILDING | [vincenzo-afk/NOVA-exe](https://github.com/vincenzo-afk/NOVA-exe) · 23★ · 2mo ago |
 | 005 | **Kernel-One** — Industrial AI operating environment — every AI action controlled, auditable, permission-aware. | ● BUILDING | [vincenzo-afk/Kernel-One](https://github.com/vincenzo-afk/Kernel-One) · 23★ · 3mo ago |
 | 006 | **CypherID** — Blockchain-based secure platform for identity, access control, and digital asset management. | ● BUILDING | [vincenzo-afk/CypherID](https://github.com/vincenzo-afk/CypherID) · 27★ · 2mo ago |
 | 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 46★ · 4mo ago |
 | 008 | **PrivatePulse-AI** — RAG-powered confidential document intelligence with grounded, cited answers. Hackathon-built. | ● OPERATIONAL | [vincenzo-afk/PrivatePulse-AI](https://github.com/vincenzo-afk/PrivatePulse-AI) · 40★ · 3mo ago |
-| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 12d ago |
+| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 13d ago |
 
 Progress bars are manual build estimates; stars + last-push are live from the API. Edit `data/projects.json` to change the manifest.
 <!-- /OS:missions-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,819 real contributions** across **217 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
+**🏎️ NOW PLAYING: CODE RACING** — fueled by **4,822 real contributions** across **217 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🌌 GALAXY**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 11
 
-XP  █░░░░░░░░░░░░░░░░░░░░░  6%  (14,673 XP)
+XP  █░░░░░░░░░░░░░░░░░░░░░  6%  (14,686 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,237 ......... +2 XP each
-FOLLOWERS ×162 ....... +5 XP each
-GRIND ×4,819 .... +1 XP each
+FOLLOWERS ×164 ....... +5 XP each
+GRIND ×4,822 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
+11:59  pushed to Agentcove
+09:43  merged PR #63 in Agentcove
+18:30  created branch in Agentcove
 17:56  pushed to NEXUS-ENGINE
 18:25  pushed to NEXUS-ENGINE
 15:57  created branch in NEXUS-ENGINE
 18:23  created branch in Agentcove
-18:48  pushed to Agentcove
-17:28  deleted branch in Agentcove
-17:21  created branch in Agentcove
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — vincenzo-afk, NIGHTFALL, Agentcove in active development
+└── Building systems instead of demos — Agentcove, vincenzo-afk, NIGHTFALL in active development
 ```
 <!-- /OS:lore -->
 
@@ -307,8 +307,8 @@ Top repositories by stars (live, 2026-12-29) — click any row to warp in:
 | [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Sep 10 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
+| [Agentcove](https://github.com/vincenzo-afk/Agentcove) | 40 | Python | Dec 29 |
 | [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 29 |
-| [Agentcove](https://github.com/vincenzo-afk/Agentcove) | 40 | Python | Dec 28 |
 <!-- /OS:top-repos -->
 
 <details>
