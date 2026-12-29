@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-28T19:37:47.874Z",
-  "day": "2026-12-28",
+  "checkedAt": "2026-12-29T16:53:05.872Z",
+  "day": "2026-12-29",
   "blog": {
     "url": "https://vincenzo-afk.vercel.app/",
-    "ok": true,
-    "http": 200,
-    "ms": 136,
+    "ok": false,
+    "http": 402,
+    "ms": 202,
     "error": null
   },
   "summary": {
     "missions": 9,
     "ok": 9,
     "failed": 0,
-    "blogOk": true
+    "blogOk": false
   },
   "missions": [
     {
@@ -24,7 +24,7 @@
       "lastPush": "2026-09-03",
       "openIssues": 1,
       "archived": false,
-      "ms": 364,
+      "ms": 401,
       "note": null
     },
     {
@@ -36,7 +36,7 @@
       "lastPush": "2026-12-28",
       "openIssues": 0,
       "archived": false,
-      "ms": 343,
+      "ms": 301,
       "note": null
     },
     {
@@ -48,7 +48,7 @@
       "lastPush": "2026-08-26",
       "openIssues": 0,
       "archived": false,
-      "ms": 283,
+      "ms": 386,
       "note": null
     },
     {
@@ -60,7 +60,7 @@
       "lastPush": "2026-10-03",
       "openIssues": 1,
       "archived": false,
-      "ms": 373,
+      "ms": 299,
       "note": null
     },
     {
@@ -72,7 +72,7 @@
       "lastPush": "2026-09-18",
       "openIssues": 0,
       "archived": false,
-      "ms": 288,
+      "ms": 305,
       "note": null
     },
     {
@@ -84,7 +84,7 @@
       "lastPush": "2026-10-18",
       "openIssues": 1,
       "archived": false,
-      "ms": 303,
+      "ms": 307,
       "note": null
     },
     {
@@ -96,7 +96,7 @@
       "lastPush": "2026-08-23",
       "openIssues": 0,
       "archived": false,
-      "ms": 288,
+      "ms": 282,
       "note": null
     },
     {
@@ -108,7 +108,7 @@
       "lastPush": "2026-09-19",
       "openIssues": 2,
       "archived": false,
-      "ms": 317,
+      "ms": 334,
       "note": null
     },
     {
@@ -120,7 +120,7 @@
       "lastPush": "2026-12-16",
       "openIssues": 1,
       "archived": false,
-      "ms": 264,
+      "ms": 318,
       "note": null
     }
   ]

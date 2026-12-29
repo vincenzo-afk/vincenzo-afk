@@ -204,10 +204,10 @@ Health is verified read-only by `.github/workflows/health-check.yml` — it fail
 
 <!-- OS:ops -->
 ```text
-LAST OPS CHECK .... 2026-12-28 UTC
-PORTFOLIO ......... ● ONLINE (HTTP 200, 136ms)
+LAST OPS CHECK .... 2026-12-29 UTC
+PORTFOLIO ......... ● OFFLINE (HTTP 402)
 MISSIONS .......... 9/9 reachable via API
-VERDICT ........... ● ALL SYSTEMS NOMINAL
+VERDICT ........... ● ATTENTION — SEE FAILURES ABOVE
 ```
 <!-- /OS:ops -->
 
