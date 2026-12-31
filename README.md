@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (vincenzo-afk pushed 7h ago)
+STATUS ............ ● BUILDING (Fyndagent pushed 1h ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -64,12 +64,12 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 | Metric | Live value (2026-12-31) | Source |
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
-| Stars earned | **3,237** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,832** | public contribution graph (parsed, no auth) |
-| Followers / Following | **166 / 146** | user profile |
+| Stars earned | **3,238** | sum of `stargazers_count` over all repos |
+| Contributions (1y) | **4,847** | public contribution graph (parsed, no auth) |
+| Followers / Following | **167 / 147** | user profile |
 | Forks | **32** | sum of `forks_count` |
-| Last push | **vincenzo-afk, 7h ago** | repos sorted by `pushed_at` |
-| Fresh builds | vincenzo-afk · Agentcove · NIGHTFALL | last 3 pushes |
+| Last push | **Fyndagent, 1h ago** | repos sorted by `pushed_at` |
+| Fresh builds | Fyndagent · KingstonConnect · foodiexz | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🌌 NOW PLAYING: GALAXY** — fueled by **4,832 real contributions** across **219 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
+**🌌 NOW PLAYING: GALAXY** — fueled by **4,847 real contributions** across **219 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 11
 
-XP  ██░░░░░░░░░░░░░░░░░░░░  7%  (14,716 XP)
+XP  ██░░░░░░░░░░░░░░░░░░░░  8%  (14,738 XP)
 
 REPOS ×113 ............ +20 XP each
-STARS ×3,237 ......... +2 XP each
-FOLLOWERS ×166 ....... +5 XP each
-GRIND ×4,832 .... +1 XP each
+STARS ×3,238 ......... +2 XP each
+FOLLOWERS ×167 ....... +5 XP each
+GRIND ×4,847 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
-16:22  pushed to NIGHTFALL
-18:35  pushed to NIGHTFALL
-14:27  pushed to Agentcove
-13:23  pushed to Agentcove
-12:38  pushed to Agentcove
-12:20  pushed to NEXUS-ENGINE
-12:18  pushed to Agentcove
+21:20  opened PR #73 in Fyndagent
+21:17  merged PR #72 in Fyndagent
+21:07  opened PR #72 in Fyndagent
+21:03  opened PR #71 in Fyndagent
+21:00  merged PR #70 in Fyndagent
+20:23  pushed to Fyndagent
+19:50  opened PR #70 in Fyndagent
 ```
 <!-- /OS:transmissions -->
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — vincenzo-afk, Agentcove, NIGHTFALL in active development
+└── Building systems instead of demos — Fyndagent, KingstonConnect, foodiexz in active development
 ```
 <!-- /OS:lore -->
 
@@ -304,11 +304,11 @@ Top repositories by stars (live, 2026-12-31) — click any row to warp in:
 |---|---|---|---|
 | [WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) | 46 | Python | Aug 23 |
 | [NOVA](https://github.com/vincenzo-afk/NOVA) | 44 | Python | Sep 19 |
-| [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Sep 10 |
+| [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Dec 31 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
+| [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | 40 | Python | Dec 31 |
 | [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 31 |
-| [Agentcove](https://github.com/vincenzo-afk/Agentcove) | 40 | Python | Dec 29 |
 <!-- /OS:top-repos -->
 
 <details>
