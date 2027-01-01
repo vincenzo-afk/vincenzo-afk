@@ -1,6 +1,6 @@
 # Setup notes
 
-`.github/workflows/update-profile.yml` is the only scheduled workflow. Once a
+`.github/workflows/update-profile.yml` is the only workflow. Once a
 day (00:17 UTC, though GitHub may start it late) it runs
 `scripts/update-readme.mjs`, which fetches live data from the GitHub API and
 commits the result. To refresh immediately: Actions → Update profile → Run
@@ -34,10 +34,3 @@ differ between a personal token and the one used by Actions.
 The workflow uses the automatic `GITHUB_TOKEN`, so there are no secrets to
 create. `Settings → Actions → General → Workflow permissions` must allow read
 and write.
-
-## Inactive files
-
-The previous "Developer OS" profile is still here but no longer scheduled: the
-other workflows (manual trigger only), `scripts/generate-os.mjs`,
-`scripts/daily-ops.mjs`, `scripts/generate-icons.mjs`, the SVGs directly in
-`assets/`, `assets/icons/`, and the other files in `data/`.
