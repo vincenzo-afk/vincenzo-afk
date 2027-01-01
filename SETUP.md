@@ -1,45 +1,43 @@
-# BK // DEVELOPER OS — Setup Notes
+# Setup notes
 
-This repo is a living, self-updating GitHub profile. No numbers are
-hand-maintained: everything dynamic is regenerated from the real GitHub API.
+`.github/workflows/update-profile.yml` is the only scheduled workflow. Once a
+day (00:17 UTC, though GitHub may start it late) it runs
+`scripts/update-readme.mjs`, which fetches live data from the GitHub API and
+commits the result. To refresh immediately: Actions → Update profile → Run
+workflow.
 
-## What runs automatically
+If a run fails, nothing is committed and the last good version stays up.
 
-| Workflow | Trigger | What it does |
+## What to edit
+
+| File | What it is | Edit by hand? |
 |---|---|---|
-| `.github/workflows/update-profile.yml` | every 6h, on push to `data/**` / `scripts/generate-os.mjs` / `README.md`, or manual | Runs the generator and commits back `README.md` + `assets/*.svg` + `data/telemetry.json` + `data/transmissions.json` |
-| `.github/workflows/update-contributions.yml` | daily, or manual | Same generator on its own cadence for the season / XP / achievements art |
-| `.github/workflows/daily-ops.yml` | daily, or manual | Real checks (portfolio HTTP + mission repo API status) committed to `data/ops-report.json` + README ops region |
-| `.github/workflows/health-check.yml` | daily, or manual | Read-only: asserts all 7 SVGs + all 16 README markers exist with no `undefined`/`NaN` leaks. Never commits |
-| `.github/workflows/snake.yml` | on push to `main`, every 12h, or manual | Contribution snake on the `output` branch |
-| `.github/workflows/waka.yml` | manual until enabled | Optional WakaTime stats — see the file header for setup |
+| `README.md` | The profile page | Yes, except between `<!-- AUTO:… -->` markers |
+| `data/projects.json` | Projects listed under "Things I've built"; uses `name`, `repo` and `objective` | Yes |
+| `assets/art/*.svg` | Banner, illustration and icons | Yes |
+| `assets/cards/*.svg` | Stat cards | No, regenerated daily |
 
-All workflows use the automatic `GITHUB_TOKEN` — no secrets to create.
-Commits are authored as `vincenzo-afk` so automation shows up on the graph.
+## Run it locally
 
-## The data model
-
-| File | Controls | By hand? |
-|---|---|---|
-| `data/profile.json` | Identity, currently, quests, research, experiment, player card, loadout, lore templates (`{{repos}}`, `{{stars}}`, `{{fresh3}}`, `{{created}}`) | ✅ edit freely |
-| `data/projects.json` | Mission manifest: which repos are missions, plus `status` / `progress` / `objective` | ✅ edit freely |
-| `data/achievements.json` | Unlock rules evaluated against live data | ✅ edit freely |
-| `data/telemetry.json`, `data/transmissions.json` | Last fetched API snapshot | ❌ generated — never edit |
-| `assets/*.svg` | All profile visuals | ❌ generated — never edit |
-| `README.md` (inside `<!-- OS:… -->` markers) | Every number, date, table | ❌ generated — edit prose/structure only |
-
-## Re-running locally
+Needs Node 18+ and a GitHub token. There is nothing to install.
 
 ```bash
-node scripts/generate-os.mjs
-# GITHUB_TOKEN=ghp_xxx GH_USERNAME=vincenzo-afk node scripts/generate-os.mjs
+GITHUB_TOKEN=$(gh auth token) node scripts/update-readme.mjs
 ```
 
-Node 18+ only, zero dependencies. Without API access it reuses the last
-snapshot; with no snapshot it renders an honest "temporarily unavailable"
-state instead of fake numbers.
+Private repositories are left out of the repo lists and language cards.
+Totals such as commits and contributions use GitHub's own counts, which can
+differ between a personal token and the one used by Actions.
 
-## One manual step after pushing
+## Permissions
 
-`Settings → Actions → General → Workflow permissions → Read and write
-permissions`, otherwise the workflows can't push their updates back.
+The workflow uses the automatic `GITHUB_TOKEN`, so there are no secrets to
+create. `Settings → Actions → General → Workflow permissions` must allow read
+and write.
+
+## Inactive files
+
+The previous "Developer OS" profile is still here but no longer scheduled: the
+other workflows (manual trigger only), `scripts/generate-os.mjs`,
+`scripts/daily-ops.mjs`, `scripts/generate-icons.mjs`, the SVGs directly in
+`assets/`, `assets/icons/`, and the other files in `data/`.

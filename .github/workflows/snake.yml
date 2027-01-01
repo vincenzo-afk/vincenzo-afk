@@ -1,12 +1,7 @@
 name: 🐍 Generate Cyberpunk Contribution Snake
 
 on:
-  push:
-    branches:
-      - main
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # schedule removed: update-profile.yml is the one daily job
 
 jobs:
   generate-snake:

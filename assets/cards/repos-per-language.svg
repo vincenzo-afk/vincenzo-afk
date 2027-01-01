@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-label="Repos per language" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<title>Repos per language</title>
+<rect width="340" height="200" rx="6" fill="#2e3440"/>
+<text x="24" y="38" font-size="20" fill="#88c0d0">Repos per language</text>
+<rect x="24" y="59" width="13" height="13" rx="2" fill="#3178c6"/><text x="46" y="70" font-size="14" fill="#e5e9f0">TypeScript</text><text x="174" y="70" font-size="13" text-anchor="end" fill="#aeb8c9">31%</text>
+<rect x="24" y="81" width="13" height="13" rx="2" fill="#f1e05a"/><text x="46" y="92" font-size="14" fill="#e5e9f0">JavaScript</text><text x="174" y="92" font-size="13" text-anchor="end" fill="#aeb8c9">28%</text>
+<rect x="24" y="103" width="13" height="13" rx="2" fill="#3572A5"/><text x="46" y="114" font-size="14" fill="#e5e9f0">Python</text><text x="174" y="114" font-size="13" text-anchor="end" fill="#aeb8c9">26%</text>
+<rect x="24" y="125" width="13" height="13" rx="2" fill="#A97BFF"/><text x="46" y="136" font-size="14" fill="#e5e9f0">Kotlin</text><text x="174" y="136" font-size="13" text-anchor="end" fill="#aeb8c9">3%</text>
+<rect x="24" y="147" width="13" height="13" rx="2" fill="#e34c26"/><text x="46" y="158" font-size="14" fill="#e5e9f0">HTML</text><text x="174" y="158" font-size="13" text-anchor="end" fill="#aeb8c9">3%</text>
+<rect x="24" y="169" width="13" height="13" rx="2" fill="#7b88a1"/><text x="46" y="180" font-size="14" fill="#e5e9f0">Other</text><text x="174" y="180" font-size="13" text-anchor="end" fill="#aeb8c9">8%</text>
+<path d="M256.00 61.00A57 57 0 0 1 308.57 140.02L284.59 129.98A31 31 0 0 0 256.00 87.00Z" fill="#3178c6" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M308.57 140.02A57 57 0 0 1 223.68 164.95L238.42 143.53A31 31 0 0 0 284.59 129.98Z" fill="#f1e05a" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M223.68 164.95A57 57 0 0 1 211.76 82.06L231.94 98.45A31 31 0 0 0 238.42 143.53Z" fill="#3572A5" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M211.76 82.06A57 57 0 0 1 219.36 74.34L236.07 94.25A31 31 0 0 0 231.94 98.45Z" fill="#A97BFF" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M219.36 74.34A57 57 0 0 1 228.29 68.19L240.93 90.91A31 31 0 0 0 236.07 94.25Z" fill="#e34c26" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M228.29 68.19A57 57 0 0 1 256.00 61.00L256.00 87.00A31 31 0 0 0 240.93 90.91Z" fill="#7b88a1" stroke="#2e3440" stroke-width="1.5"/>
+</svg>

@@ -4,9 +4,7 @@ name: 🌐 Health Check
 # all 7 SVGs + all 16 README regions exist, and no placeholder leaks
 # (undefined/NaN/API ERROR) reach visitors. Never commits.
 on:
-  schedule:
-    - cron: "30 1 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # schedule removed: update-profile.yml is the one daily job
 
 permissions:
   contents: read

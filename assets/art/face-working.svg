@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Relieved face: it works">
+<title>Relieved face: it works</title>
+<defs><radialGradient id="g" cx="40%" cy="30%" r="75%"><stop offset="0" stop-color="#ffe670"/><stop offset="1" stop-color="#ffb02e"/></radialGradient></defs><g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="2.6s" repeatCount="indefinite" /><circle cx="60" cy="60" r="50" fill="url(#g)"/><path d="M30 54q10 9 20 0M70 54q10 9 20 0M42 76q18 16 36 0" fill="none" stroke="#5b3a1e" stroke-width="4.5" stroke-linecap="round"/><path d="M30 38q8-6 16-4M90 38q-8-6-16-4" fill="none" stroke="#a5682a" stroke-width="4" stroke-linecap="round"/><circle cx="28" cy="70" r="7" fill="#ff8f6b" opacity=".6"/><circle cx="92" cy="70" r="7" fill="#ff8f6b" opacity=".6"/></g>
+</svg>

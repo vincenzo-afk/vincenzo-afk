@@ -5,9 +5,7 @@ name: 🔧 Daily Ops
 # data/ops-report.json + the README ops region. Green or red — whatever
 # is true. Nothing fabricated, nothing backdated.
 on:
-  schedule:
-    - cron: "0 9 * * *" # daily
-  workflow_dispatch:
+  workflow_dispatch: # schedule removed: update-profile.yml is the one daily job
 
 permissions:
   contents: write

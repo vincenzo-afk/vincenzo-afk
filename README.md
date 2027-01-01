@@ -1,352 +1,151 @@
-<!-- BK // DEVELOPER OS — living profile. Every dynamic value lives between OS markers and is regenerated from the real GitHub API by scripts/generate-os.mjs (CI every 6h). Edit prose/structure freely; never hand-edit numbers inside markers. -->
-<p align="center"><code>BK // DEVELOPER OS — ● ONLINE</code></p>
+<div align="center">
 
-[![boot — click to launch portfolio](assets/hero.svg)](https://vincenzo-afk.vercel.app/)
-
-<h1 align="center">BHARANI KUMAR</h1>
-<p align="center"><b>Full Stack Developer · AI Systems Builder · Researcher</b></p>
-
-> Building intelligent software, automation systems, developer tools, and AI-powered systems at the intersection of software engineering and emerging technology.
->
-> *Build intelligent systems that solve real problems rather than simply wrapping an API.*
-
-<p align="center">
-  <a href="#-mission-control">PROJECTS</a> ·
-  <a href="#-research-lab">RESEARCH</a> ·
-  <a href="https://github.com/vincenzo-afk?tab=repositories">GITHUB</a> ·
-  <a href="https://vincenzo-afk.vercel.app/">PORTFOLIO</a>
-</p>
-
-<p align="center">
-  <b>WARP MENU — click anything, everything flies somewhere:</b><br/>
-  🖥️ <a href="https://vincenzo-afk.vercel.app/">Portfolio</a> ·
-  📦 <a href="https://github.com/vincenzo-afk?tab=repositories">All Repos</a> ·
-  ⭐ <a href="https://github.com/vincenzo-afk?tab=stars">Starred</a> ·
-  👥 <a href="https://github.com/vincenzo-afk?tab=followers">Followers</a> ·
-  🏆 <a href="https://github.com/vincenzo-afk?tab=achievements">Achievements</a> ·
-  📊 <a href="https://github.com/vincenzo-afk">Contribution Graph</a>
-</p>
-
----
-## 🎮 PLAYER PROFILE
-
-<!-- OS:player -->
-```text
-PLAYER ............ Bharani Kumar S (@vincenzo-afk)
-CLASS ............. Full Stack Developer / AI Engineer
-SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
-LOCATION .......... Tamil Nadu, India
-OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (GRAVITY-ZERO pushed 2h ago)
-
-PRIMARY ........... AI Systems
-ACTIVE ............ Full Stack Engineering
-EXPLORING ......... Systems / Rust
-EXPERIMENTAL ...... Speech / Multimodal / Blockchain identity
-```
-<!-- /OS:player -->
-
----
-## 🧠 SKILL TREE
-
-[![skill tree — click for loadout](assets/skill-tree.svg)](#-loadout)
-
-<!-- OS:skill-mix -->
-Live language mix behind this tree (real repo data, Jan 2027): **TypeScript 33 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Dart 2 · Rust 2 · Java 2 · CSS 2** — 114 public repos. Language counts describe the repos, not skill claims.
-<!-- /OS:skill-mix -->
-
----
-## ⚡ LIVE TELEMETRY
-
-[![telemetry — click for live profile](assets/telemetry.svg)](https://github.com/vincenzo-afk)
-
-<!-- OS:telemetry-table -->
-| Metric | Live value (2027-01-01) | Source |
-|---|---|---|
-| Public repositories | **114** | `api.github.com/users/vincenzo-afk` |
-| Stars earned | **3,240** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,999** | public contribution graph (parsed, no auth) |
-| Followers / Following | **167 / 147** | user profile |
-| Forks | **33** | sum of `forks_count` |
-| Last push | **GRAVITY-ZERO, 2h ago** | repos sorted by `pushed_at` |
-| Fresh builds | GRAVITY-ZERO · Fyndagent · IRIS | last 3 pushes |
-
-Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
-<!-- /OS:telemetry-table -->
-
----
-## 🚀 MISSION CONTROL
-
-[![missions — click to browse all repos](assets/mission-control.svg)](https://github.com/vincenzo-afk?tab=repositories)
-
-<!-- OS:missions-table -->
-| # | Mission | Status | Live repo |
-|---|---|---|---|
-| 001 | **DEVNEXUS** — AI-powered developer command center: GitHub context, progress narratives, smart TODOs, hackathon planning. | ● OPERATIONAL | [vincenzo-afk/DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) · 41★ · 4mo ago |
-| 002 | **NEXUS-ENGINE** — Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | ● OPERATIONAL | [vincenzo-afk/NEXUS-ENGINE](https://github.com/vincenzo-afk/NEXUS-ENGINE) · 40★ · 4d ago |
-| 003 | **Zen-2** — 124M-parameter decoder-only LLM from scratch — RoPE, RMSNorm, SwiGLU, GQA, KV Cache, BPE. | ● RESEARCH | [vincenzo-afk/Zen-2](https://github.com/vincenzo-afk/Zen-2) · 38★ · 4mo ago |
-| 004 | **NOVA-exe** — Local-first desktop AI agent platform. Most recently pushed repo — under active construction. | ● BUILDING | [vincenzo-afk/NOVA-exe](https://github.com/vincenzo-afk/NOVA-exe) · 23★ · 3mo ago |
-| 005 | **Kernel-One** — Industrial AI operating environment — every AI action controlled, auditable, permission-aware. | ● BUILDING | [vincenzo-afk/Kernel-One](https://github.com/vincenzo-afk/Kernel-One) · 23★ · 3mo ago |
-| 006 | **CypherID** — Blockchain-based secure platform for identity, access control, and digital asset management. | ● BUILDING | [vincenzo-afk/CypherID](https://github.com/vincenzo-afk/CypherID) · 27★ · 2mo ago |
-| 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 46★ · 4mo ago |
-| 008 | **PrivatePulse-AI** — RAG-powered confidential document intelligence with grounded, cited answers. Hackathon-built. | ● OPERATIONAL | [vincenzo-afk/PrivatePulse-AI](https://github.com/vincenzo-afk/PrivatePulse-AI) · 40★ · 3mo ago |
-| 009 | **browserbrain** — Browser-first local AI research workspace — on-device inference with free web grounding. | ● EXPERIMENTAL | [vincenzo-afk/browserbrain](https://github.com/vincenzo-afk/browserbrain) · 40★ · 16d ago |
-
-Progress bars are manual build estimates; stars + last-push are live from the API. Edit `data/projects.json` to change the manifest.
-<!-- /OS:missions-table -->
-
----
-## 🛰️ SPACE MISSION — CURRENT SEASON
-
-[![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
-
-<!-- OS:season-note -->
-**🌌 NOW PLAYING: GALAXY** — fueled by **4,999 real contributions** across **220 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
-<!-- /OS:season-note -->
-
-## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
-
-<!-- OS:level -->
-```text
-BK // LEVEL 11
-
-XP  ███░░░░░░░░░░░░░░░░░░░  15%  (14,924 XP)
-
-REPOS ×114 ............ +20 XP each
-STARS ×3,240 ......... +2 XP each
-FOLLOWERS ×167 ....... +5 XP each
-GRIND ×4,999 .... +1 XP each
-```
-<!-- /OS:level -->
-
----
-## 🏆 ACHIEVEMENTS
-
-[![achievements — click for GitHub achievements](assets/achievements.svg)](https://github.com/vincenzo-afk?tab=achievements)
-
-<!-- OS:achievements-note -->
-Rules live in `data/achievements.json` and are evaluated against live data — 12/14 unlocked, `SYSTEMS DIVER — SHIPPED RUST` still locked. No invented unlocks.
-<!-- /OS:achievements-note -->
-
----
-## 🧪 RESEARCH LAB
-
-<!-- OS:research -->
-```text
-INVESTIGATING
-  AI Agents · Speech AI · AI Systems · Systems · Multimodal AI
-
-EXPERIMENTING
-  MCP · Local LLMs · Tool Calling · Agent Memory · Browser AI
-
-UNDERSTANDING
-  Transformers · RAG · Inference · Distributed Systems · Compilers
-```
-
-> **CURRENT RESEARCH:** How far can autonomous software agents operate reliably without continuous human intervention?
-<!-- /OS:research -->
-
----
-## ⚔️ LOADOUT
-
-<!-- OS:loadout -->
-```text
-EQUIPPED
-  TypeScript · Python · React/Next.js · FastAPI · PyTorch · Transformers · RAG · MCP · Agents · PostgreSQL · Redis · Docker · GitHub Actions
-
-CURRENTLY LEARNING
-  Rust · Systems · Search ranking (BM25/PageRank) · Distributed training
-
-EXPERIMENTAL
-  Speech AI · Multimodal AI · WebGPU/WASM inference · WiFi CSI sensing · On-chain identity
-```
-<!-- /OS:loadout -->
-
----
-## 📡 LIVE TRANSMISSIONS
-
-Real public events, refreshed by the pipeline (`data/transmissions.json`):
-
-<!-- OS:transmissions -->
-```text
-17:47  pushed to Fyndagent
-17:26  pushed to Fyndagent
-17:09  pushed to Fyndagent
-12:29  release activity in GRAVITY-ZERO
-12:28  merged PR #6 in GRAVITY-ZERO
-12:19  opened PR #6 in GRAVITY-ZERO
-07:41  pushed to Fyndagent
-```
-<!-- /OS:transmissions -->
-
----
-## 🌐 SYSTEM STATUS
-
-<!-- OS:sysstatus -->
-```text
-┌─────────────────────────────────────┐
-│ SYSTEM STATUS                       │
-├─────────────────────────────────────┤
-│ GitHub            ● CONNECTED       │
-│ Profile pipeline  ● ONLINE          │
-│ NOVA-exe          ● DEVELOPMENT     │
-│ Kernel-One        ● DEVELOPMENT     │
-│ CypherID          ● DEVELOPMENT     │
-│                                     │
-│ LAST SYNC         2027-01-01 UTC    │
-└─────────────────────────────────────┘
-```
-
-Health is verified read-only by `.github/workflows/health-check.yml` — it fails the run rather than ever rendering `undefined`/`NaN` to visitors.
-<!-- /OS:sysstatus -->
-
-### Daily Ops — real checks, committed daily
-
-<!-- OS:ops -->
-```text
-LAST OPS CHECK .... 2027-01-01 UTC
-PORTFOLIO ......... ● OFFLINE (HTTP 402)
-MISSIONS .......... 9/9 reachable via API
-VERDICT ........... ● ATTENTION — SEE FAILURES ABOVE
-```
-<!-- /OS:ops -->
-
----
-## 🌌 PROJECT CONSTELLATION
-
-[![constellation — click to explore the repos](assets/constellation.svg)](https://github.com/vincenzo-afk?tab=repositories)
-
-```text
-AI SYSTEMS → AGENTS → AUTOMATION → FULL-STACK → EXPERIMENTS
-```
-
-Every node links back to its mission row above — one engineering journey, not isolated repos.
-
----
-## 📖 DEVELOPER LORE
-
-<!-- OS:lore -->
-```text
-2025
-└── Account created Sep 2025 — first repos, full-stack experiments, Developer-OS portfolio
-
-2025-26
-└── AI systems enter the lab — NOVA, Zen-2 (124M LLM from scratch), OpenAgentNet, AgentWeb
-
-2026
-└── 114 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
-
-NOW
-└── Building systems instead of demos — GRAVITY-ZERO, Fyndagent, IRIS in active development
-```
-<!-- /OS:lore -->
-
----
-## 🧠 CURRENTLY
-
-<!-- OS:currently -->
-```text
-🔨 BUILDING ...... NOVA-exe — local-first desktop AI agent platform (TypeScript + Electron + React + SQLite)
-🧪 EXPERIMENTING  Autonomous tool-using agents with auditable, permission-aware execution (Kernel-One)
-📚 LEARNING ...... Systems + Rust (NEXUS-ENGINE search engine: BM25 + PageRank)
-🔍 RESEARCHING ... How far autonomous software agents can operate reliably without continuous human intervention
-🎯 NEXT .......... Ship something people actually use
-```
-
-Controlled by `data/profile.json` — no code changes needed.
-<!-- /OS:currently -->
-
----
-## 🎯 QUEST BOARD
-
-<!-- OS:quests -->
-```text
-MAIN QUEST
-━━━━━━━━━━━━━━━━━━━━━━
-Build a genuinely useful AI system
-STATUS: IN PROGRESS
-
-SIDE QUESTS
-━━━━━━━━━━━━━━━━━━━━━━
-□ Ship Kernel-One as a permission-aware AI execution environment
-□ Push NOVA-exe to a stable local-first release
-□ Scale Zen-2 beyond 124M params with a reproducible pipeline
-□ Publish technical research notes on agents + retrieval
-□ Contribute to open-source AI tooling
-```
-<!-- /OS:quests -->
-
----
-## 🧪 EXPERIMENT OF THE WEEK
-
-<!-- OS:experiment -->
-```text
-┌──────────────────────────────────────────┐
-│ 🧪 EXPERIMENT OF THE WEEK                │
-│                                          │
-│ Can an LLM autonomously research a       │
-│ technical question using grounded tools  │
-│ while maintaining source reliability?    │
-│                                          │
-│ VEHICLE: AgentWeb + browserbrain                  │
-│ STATUS: RUNNING                                  │
-└──────────────────────────────────────────┘
-```
-<!-- /OS:experiment -->
-
----
-## 📊 DEVELOPER TELEMETRY
-
-<!-- OS:top-repos -->
-Top repositories by stars (live, 2027-01-01) — click any row to warp in:
-
-| Repo | ★ | Lang | Last push |
-|---|---|---|---|
-| [WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) | 46 | Python | Aug 23 |
-| [NOVA](https://github.com/vincenzo-afk/NOVA) | 44 | Python | Sep 19 |
-| [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Dec 31 |
-| [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
-| [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
-| [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | 40 | Python | Jan 01 |
-| [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Jan 01 |
-<!-- /OS:top-repos -->
+<img src="assets/art/hello.svg" alt="Hello Coders, I'm Bharani!" width="60%"/><br>
+<img src="assets/art/workspace.svg" alt="Workspace" width="40%"/><br>
 
 <details>
-<summary><b>🥚 Easter eggs</b> — three hidden discoveries</summary>
+<summary><strong>Busy coding &amp; vibing to:</strong></summary>
+<br>
 
-```text
-$ whoami
-bharani — full-stack developer / ai systems builder
-
-$ ls
-projects/ experiments/ research/ unfinished-ideas/
-```
-
-```text
-↑ ↑ ↓ ↓ ← → ← → B A
-... something hums in the telemetry deck ...
-```
-
-```text
-> ACCESS LEVEL: ????
-  [ CLASSIFIED — mission 010 pending first contact ]
-
-ERROR 404
-Normal developer README not found.
-Something better was installed.
-```
+<!-- AUTO:latest -->
+[**Fyndagent**](https://github.com/vincenzo-afk/Fyndagent) · Python · pushed 1 Jan 2027<br>
+[**GRAVITY-ZERO**](https://github.com/vincenzo-afk/GRAVITY-ZERO) · TypeScript · pushed 1 Jan 2027<br>
+[**IRIS**](https://github.com/vincenzo-afk/IRIS) · Python · pushed 1 Jan 2027<br>
+[**GHOSTHUB**](https://github.com/vincenzo-afk/GHOSTHUB) · Dart · pushed 1 Jan 2027<br>
+[**KingstonConnect**](https://github.com/vincenzo-afk/KingstonConnect) · TypeScript · pushed 31 Dec 2026
+<!-- /AUTO:latest -->
 
 </details>
 
----
+![Profile views](https://komarev.com/ghpvc/?username=vincenzo-afk&style=flat&color=orange&label=PROFILE+VIEWS)
+[![Followers](https://img.shields.io/github/followers/vincenzo-afk?style=flat&label=FOLLOWERS&color=79C83D)](https://github.com/vincenzo-afk?tab=followers)
+[![X](https://img.shields.io/badge/abnormal84662-grey?style=flat&logo=x)](https://x.com/abnormal84662)
 
-<!-- OS:footer -->
+</div>
+
+<hr>
+
+![Tools I use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
+![:](https://img.shields.io/badge/-%3A-orange)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=FFD43B)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3B3B3B?style=flat&logo=flask&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat&logo=supabase&logoColor=3FCF8E)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
+
+```typescript
+// tools_I_use organized
+
+class About extends Me {
+  readonly myTools = {
+    programmingLanguages: [
+      "TypeScript", "JavaScript", "Python", "Rust", "Java", "Kotlin", "Dart",
+    ],
+    otherLanguages: ["HTML", "CSS"],
+    frameworks: ["React", "Next.js", "Electron", "FastAPI", "Flask"],
+    ai: ["PyTorch", "Transformers", "RAG", "MCP", "Agents"],
+    databases: ["PostgreSQL", "Redis", "SQLite", "Supabase"],
+    otherTools: ["Git", "Docker", "GitHub Actions"],
+  };
+}
 ```
-────────────────────────────────────────
-BK.DEV SYSTEM · VERSION 27.01.01
-LAST SYNCHRONIZED 2027-01-01 UTC · SOURCE api.github.com/users/vincenzo-afk
-Built with: GitHub API · GitHub Actions · Node · SVG · SMIL
-[ SOURCE ] [ PROJECTS ] [ CONTACT: itsmebk2007@gmail.com ]
-────────────────────────────────────────
-```
-<!-- /OS:footer -->
+
+### Hey, I'm Bharani 👋
+
+I'm a full stack developer from Tamil Nadu, India, and most of what I build these days has some AI in it.
+
+I learn by building things, which is how I ended up with over a hundred repos here. One is a language model I wrote from scratch. Another is a search engine in Rust. One works out whether someone is in a room using nothing but WiFi signals. Some are finished, some are still a mess, and I'm fine with that.
+
+What I care about is making AI do something useful, not just putting a chat box on top of an API. The question I keep coming back to is how long you can leave an agent alone before it does something silly.
+
+If you're working on something similar, or you've found a bug in one of my projects, send me a mail. I'd like to hear about it.
+
+<img align="right" src="assets/art/penguin.svg" alt="Penguin" width="15%"/>
+
+- <img src="assets/art/coder.svg" alt="" width="25"/> &nbsp; I'm currently learning **Rust & systems programming**.
+- <img src="assets/art/terminal.svg" alt="" width="25"/> &nbsp; I like building **AI agents and local-first tools**.
+- <img src="assets/art/chat.svg" alt="" width="25"/> &nbsp; Ask me about **LLMs, RAG, full-stack development, or anything**.
+- <img src="assets/art/mail.svg" alt="" width="25"/> &nbsp; Reach me at **[itsmebk2007@gmail.com](mailto:itsmebk2007@gmail.com)**.
+- &nbsp;<img src="assets/art/bolt.svg" alt="" width="14"/> &nbsp;&nbsp; Fun fact: I built a **124M-parameter LLM from scratch**, [Zen-2](https://github.com/vincenzo-afk/Zen-2).
+
+<br clear="right">
+
+### What I've been committing
+
+<!-- AUTO:commits -->
+| When | Repo | What I committed |
+|:--|:--|:--|
+| 1 Jan 2027 | [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | The crash report is among the addresses open on purpose ([view](https://github.com/vincenzo-afk/Fyndagent/commit/c536c512a284fafd2d5178fe0ab7f0f0e0f158a0)) |
+| 1 Jan 2027 | [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | Crash reports, an alarm when the site is down, weekly scans, privacy … ([view](https://github.com/vincenzo-afk/Fyndagent/commit/24487c4b85b10c5189ee14510b196822772ba14b)) |
+| 1 Jan 2027 | [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | Digests go out on the live site, never twice, and one bad address sto… ([view](https://github.com/vincenzo-afk/Fyndagent/commit/b854696204a635557fe9eadca83deaacfe3ffd58)) |
+| 1 Jan 2027 | [GRAVITY-ZERO](https://github.com/vincenzo-afk/GRAVITY-ZERO) | chore&#58; version 1.1.0 ([view](https://github.com/vincenzo-afk/GRAVITY-ZERO/commit/24aad98f803caca19a4e9929120eb2948d9c4c2a)) |
+| 1 Jan 2027 | [GRAVITY-ZERO](https://github.com/vincenzo-afk/GRAVITY-ZERO) | fix&#40;ui&#41;&#58; keep an empty boost tank from restarting the speed glow ([view](https://github.com/vincenzo-afk/GRAVITY-ZERO/commit/cbad92afd59a0f9d00ca1fd51797d2aad4700fdc)) |
+| 1 Jan 2027 | [GRAVITY-ZERO](https://github.com/vincenzo-afk/GRAVITY-ZERO) | feat&#40;client&#41;&#58; opening camera swing, light rings, boost and landing ef… ([view](https://github.com/vincenzo-afk/GRAVITY-ZERO/commit/292065302d71bdbab789948ec238743d84bf2807)) |
+| 1 Jan 2027 | [GRAVITY-ZERO](https://github.com/vincenzo-afk/GRAVITY-ZERO) | feat&#40;ui&#41;&#58; animate the countdown, place changes, title and menus ([view](https://github.com/vincenzo-afk/GRAVITY-ZERO/commit/586ccf60109af3af86ee550c1e1cc12726e1ed2d)) |
+| 1 Jan 2027 | [GRAVITY-ZERO](https://github.com/vincenzo-afk/GRAVITY-ZERO) | docs&#58; skip Newgrounds because of its rule on AI&#45;made games ([view](https://github.com/vincenzo-afk/GRAVITY-ZERO/commit/2ce8bbed361b07b16e726dd5e0229f83e2451c5f)) |
+<!-- /AUTO:commits -->
+
+<div align="center">
+
+<a href="https://github.com/vincenzo-afk?tab=repositories"><img src="assets/cards/stats.svg" alt="GitHub stats" width="32.5%"/></a>
+<a href="https://github.com/vincenzo-afk?tab=repositories"><img src="assets/cards/repos-per-language.svg" alt="Repos per language" width="32.5%"/></a>
+<a href="https://github.com/vincenzo-afk?tab=repositories"><img src="assets/cards/commits-per-language.svg" alt="Commits per language" width="32.5%"/></a>
+
+<details>
+<summary>More stats</summary>
+<br>
+<img src="assets/cards/activity.svg" alt="Contributions over the last year"/>
+</details>
+
+<details>
+<summary>Things I've built</summary>
+<br>
+
+<!-- AUTO:projects -->
+| Project | What it is | Stars |
+|:--|:--|--:|
+| [**DEVNEXUS**](https://github.com/vincenzo-afk/DEVNEXUS) | AI-powered developer command center: GitHub context, progress narratives, smart TODOs, hackathon planning. | 41 |
+| [**NEXUS-ENGINE**](https://github.com/vincenzo-afk/NEXUS-ENGINE) | Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | 40 |
+| [**Zen-2**](https://github.com/vincenzo-afk/Zen-2) | 124M-parameter decoder-only LLM from scratch — RoPE, RMSNorm, SwiGLU, GQA, KV Cache, BPE. | 38 |
+| [**NOVA-exe**](https://github.com/vincenzo-afk/NOVA-exe) | Local-first desktop AI agent platform, under active construction. | 23 |
+| [**Kernel-One**](https://github.com/vincenzo-afk/Kernel-One) | Industrial AI operating environment — every AI action controlled, auditable, permission-aware. | 23 |
+| [**CypherID**](https://github.com/vincenzo-afk/CypherID) | Blockchain-based secure platform for identity, access control, and digital asset management. | 27 |
+| [**WIFI-SENSE**](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) | WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | 46 |
+| [**PrivatePulse-AI**](https://github.com/vincenzo-afk/PrivatePulse-AI) | RAG-powered confidential document intelligence with grounded, cited answers. Hackathon-built. | 40 |
+| [**browserbrain**](https://github.com/vincenzo-afk/browserbrain) | Browser-first local AI research workspace — on-device inference with free web grounding. | 40 |
+<!-- /AUTO:projects -->
+
+</details>
+
+<hr>
+
+**Code Cycle**<br>
+
+<img src="assets/art/face-broken.svg" width="10%" alt="Broken system!"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="assets/art/face-working.svg" width="10%" alt="It's working!"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="assets/art/face-surprised.svg" width="10%" alt="It's working but you don't know how!"/>
+
+<!-- AUTO:updated -->
+<sub>Stats refresh once a day · last updated 1 Jan 2027</sub>
+<!-- /AUTO:updated -->
+
+</div>

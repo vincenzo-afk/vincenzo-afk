@@ -1,49 +1,40 @@
-name: 🖥️ Update Profile OS
+name: Update profile
 
-# Fully self-updating profile: fetches live GitHub data, regenerates all
-# SVG assets + every dynamic README region, and commits back — no human
-# edits to numbers ever needed. Numbers come from the API, curation from
-# data/*.json, prose structure from README.md markers.
+# The only scheduled workflow in this repo: one run, one commit per day.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "data/**"
-      - "scripts/generate-os.mjs"
-      - ".github/workflows/update-profile.yml"
-      - "README.md"
   schedule:
-    - cron: "0 */6 * * *" # every 6 hours — stars, pushes, events stay fresh
+    - cron: "17 0 * * *" # 00:17 UTC; off the hour, when GitHub's scheduler is less busy
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-os
-  cancel-in-progress: true
+  group: update-profile
 
 jobs:
-  build-os:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
-      - name: Generate BK // DEVELOPER OS assets + README
+      - name: Refresh stat cards and README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USERNAME: vincenzo-afk
-        run: node scripts/generate-os.mjs
+          GH_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update-readme.mjs
 
       - name: Commit changes
         run: |
           git config user.name "vincenzo-afk"
           git config user.email "itsmebk2007@gmail.com"
-          git add README.md assets data/telemetry.json data/transmissions.json
+          git add README.md assets/cards
           git diff --cached --quiet && echo "No changes to commit" && exit 0
-          git commit -m "🖥️ Auto-update BK // DEVELOPER OS"
+          git commit -m "Daily profile update"
+          git pull --rebase
           git push

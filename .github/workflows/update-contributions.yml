@@ -4,9 +4,7 @@ name: 🛰️ Update Contributions Season
 # XP/level, achievements, transmissions). Same generator as update-profile,
 # separate schedule so the season art evolves on its own cadence.
 on:
-  schedule:
-    - cron: "15 0 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # schedule removed: update-profile.yml is the one daily job
 
 permissions:
   contents: write

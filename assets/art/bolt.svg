@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="64" viewBox="0 0 40 64" role="img" aria-label="Lightning bolt">
+<title>Lightning bolt</title>
+<path d="M24 2L4 36h13l-5 26 24-36H22z" fill="#ffc928" stroke="#f59f00" stroke-width="2" stroke-linejoin="round"><animate attributeName="fill" values="#ffc928;#fff3bf;#ffc928;#ffc928" dur="1.2s" repeatCount="indefinite" /></path>
+</svg>

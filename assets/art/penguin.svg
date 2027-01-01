@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Waving penguin">
+<title>Waving penguin</title>
+<ellipse cx="100" cy="188" rx="52" ry="7" fill="#000" opacity=".18"/><g><animateTransform attributeName="transform" type="rotate" values="-4 100 185;4 100 185;-4 100 185" dur="1.6s" repeatCount="indefinite" />
+<path d="M44 96C18 112 16 138 24 150c12-4 24-18 28-32z" fill="#2b3242"/><path d="M154 96c26-8 36-30 32-46-14 0-28 14-36 30z" fill="#2b3242"><animateTransform attributeName="transform" type="rotate" values="0 154 92;-18 154 92;0 154 92" dur="0.8s" repeatCount="indefinite" /></path>
+<path d="M100 14c44 0 60 40 60 88 0 52-22 82-60 82s-60-30-60-82c0-48 16-88 60-88z" fill="#353e52"/>
+<path d="M100 62c10-20 42-14 42 16 0 14-4 18-4 34 0 40-14 62-38 62s-38-22-38-62c0-16-4-20-4-34 0-30 32-36 42-16z" fill="#fff"/>
+<g fill="#1c2230"><ellipse cx="80" cy="78" rx="7" ry="9"><animate attributeName="ry" values="9;9;1;9" dur="3.4s" repeatCount="indefinite" keyTimes="0;.9;.95;1"/></ellipse><ellipse cx="120" cy="78" rx="7" ry="9"><animate attributeName="ry" values="9;9;1;9" dur="3.4s" repeatCount="indefinite" keyTimes="0;.9;.95;1"/></ellipse></g>
+<path d="M84 94c8-8 24-8 32 0-6 14-26 14-32 0z" fill="#ff9f1c"/><circle cx="68" cy="96" r="6" fill="#ffb3c6"/><circle cx="132" cy="96" r="6" fill="#ffb3c6"/></g>
+<ellipse cx="78" cy="184" rx="20" ry="9" fill="#ff9f1c"/><ellipse cx="122" cy="184" rx="20" ry="9" fill="#ff9f1c"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="138" viewBox="0 0 800 138" role="img" aria-label="Hello Coders, I'm Bharani!">
+<title>Hello Coders, I'm Bharani!</title>
+<defs><clipPath id="c"><rect x="88" y="20" width="624" height="100"><animate attributeName="width" values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;360;384;408;432;456;480;504;528;552;576;600;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;624;600;576;552;528;504;480;456;432;408;384;360;336;312;288;264;240;216;192;168;144;120;96;72;48;24;0;0;0;0" dur="9s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath></defs>
+<rect width="800" height="138" rx="12" fill="#fdfffc"/>
+<text x="88" y="84" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="40" font-weight="700" fill="#1f3a6e" textLength="624" xml:space="preserve" clip-path="url(#c)">Hello Coders, I'm <tspan fill="#1296db">Bharani!</tspan></text>
+<rect x="714" y="50" width="4" height="44" fill="#1296db"><animate attributeName="x" values="90;114;138;162;186;210;234;258;282;306;330;354;378;402;426;450;474;498;522;546;570;594;618;642;666;690;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;714;690;666;642;618;594;570;546;522;498;474;450;426;402;378;354;330;306;282;258;234;210;186;162;138;114;90;90;90;90" dur="9s" repeatCount="indefinite" calcMode="discrete"/><animate attributeName="opacity" values="1;0" dur="0.8s" repeatCount="indefinite" calcMode="discrete"/></rect>
+</svg>
