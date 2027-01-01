@@ -19,53 +19,39 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=vincenzo-afk&style=flat&color=orange&label=PROFILE+VIEWS)
 [![Followers](https://img.shields.io/github/followers/vincenzo-afk?style=flat&label=FOLLOWERS&color=79C83D)](https://github.com/vincenzo-afk?tab=followers)
-[![X](https://img.shields.io/badge/abnormal84662-grey?style=flat&logo=x)](https://x.com/abnormal84662)
 
 </div>
 
 <hr>
 
-![Tools I use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![:](https://img.shields.io/badge/-%3A-orange)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=FFD43B)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3B3B3B?style=flat&logo=flask&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat&logo=supabase&logoColor=3FCF8E)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
+### 🚀 Tools I use
 
-```typescript
-// tools_I_use organized
+<p>
+<img src="assets/tools/typescript.svg" alt="TypeScript"/>
+<img src="assets/tools/javascript.svg" alt="JavaScript"/>
+<img src="assets/tools/python.svg" alt="Python"/>
+<img src="assets/tools/rust.svg" alt="Rust"/>
+<img src="assets/tools/openjdk.svg" alt="Java"/>
+<img src="assets/tools/kotlin.svg" alt="Kotlin"/>
+<img src="assets/tools/dart.svg" alt="Dart"/>
+<img src="assets/tools/html5.svg" alt="HTML5"/>
+<img src="assets/tools/css.svg" alt="CSS3"/>
+<img src="assets/tools/react.svg" alt="React"/>
+<img src="assets/tools/nextdotjs.svg" alt="Next.js"/>
+<img src="assets/tools/electron.svg" alt="Electron"/>
+<img src="assets/tools/fastapi.svg" alt="FastAPI"/>
+<img src="assets/tools/flask.svg" alt="Flask"/>
+<img src="assets/tools/pytorch.svg" alt="PyTorch"/>
+<img src="assets/tools/postgresql.svg" alt="PostgreSQL"/>
+<img src="assets/tools/redis.svg" alt="Redis"/>
+<img src="assets/tools/sqlite.svg" alt="SQLite"/>
+<img src="assets/tools/supabase.svg" alt="Supabase"/>
+<img src="assets/tools/docker.svg" alt="Docker"/>
+<img src="assets/tools/githubactions.svg" alt="GitHub Actions"/>
+<img src="assets/tools/git.svg" alt="Git"/>
+</p>
 
-class About extends Me {
-  readonly myTools = {
-    programmingLanguages: [
-      "TypeScript", "JavaScript", "Python", "Rust", "Java", "Kotlin", "Dart",
-    ],
-    otherLanguages: ["HTML", "CSS"],
-    frameworks: ["React", "Next.js", "Electron", "FastAPI", "Flask"],
-    ai: ["PyTorch", "Transformers", "RAG", "MCP", "Agents"],
-    databases: ["PostgreSQL", "Redis", "SQLite", "Supabase"],
-    otherTools: ["Git", "Docker", "GitHub Actions"],
-  };
-}
-```
+<img src="assets/art/code.svg" alt="My tools as code: TypeScript, JavaScript, Python, Rust, Java, Kotlin and Dart; React, Next.js, Electron, FastAPI and Flask; PyTorch, Transformers, RAG, MCP and agents; PostgreSQL, Redis, SQLite and Supabase; Git, Docker and GitHub Actions" width="100%"/>
 
 ### Hey, I'm Bharani 👋
 
@@ -81,9 +67,9 @@ If you're working on something similar, or you've found a bug in one of my proje
 
 - <img src="assets/art/coder.svg" alt="" width="25"/> &nbsp; I'm currently learning **Rust & systems programming**.
 - <img src="assets/art/terminal.svg" alt="" width="25"/> &nbsp; I like building **AI agents and local-first tools**.
-- <img src="assets/art/chat.svg" alt="" width="25"/> &nbsp; Ask me about **LLMs, RAG, full-stack development, or anything**.
+- <img src="assets/art/chat.svg" alt="" width="25"/> &nbsp; Happy to talk about **AI agents, search engines, or a bug you're stuck on**.
 - <img src="assets/art/mail.svg" alt="" width="25"/> &nbsp; Reach me at **[itsmebk2007@gmail.com](mailto:itsmebk2007@gmail.com)**.
-- &nbsp;<img src="assets/art/bolt.svg" alt="" width="14"/> &nbsp;&nbsp; Fun fact: I built a **124M-parameter LLM from scratch**, [Zen-2](https://github.com/vincenzo-afk/Zen-2).
+- &nbsp;<img src="assets/art/bolt.svg" alt="" width="14"/> &nbsp;&nbsp; Fun fact: this page **updates itself every day**, so I don't have to.
 
 <br clear="right">
 
@@ -145,7 +131,7 @@ If you're working on something similar, or you've found a bug in one of my proje
 <img src="assets/art/face-surprised.svg" width="10%" alt="It's working but you don't know how!"/>
 
 <!-- AUTO:updated -->
-<sub>Stats refresh once a day · last updated 1 Jan 2027</sub>
+![Last updated](https://img.shields.io/date/1798823664?label=updated&style=flat&color=5e81ac)
 <!-- /AUTO:updated -->
 
 </div>

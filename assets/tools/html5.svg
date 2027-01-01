@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="46" viewBox="0 0 123 46" role="img" aria-label="HTML5">
+<title>HTML5</title>
+<rect x=".75" y=".75" width="121.5" height="44.5" rx="9" fill="#2e3440" stroke="#4c566a" stroke-width="1.5"/>
+<path transform="translate(14 10) scale(1.0833)" fill="#ff6a3d" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
+<text x="52" y="29" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#eceff4" textLength="55" lengthAdjust="spacingAndGlyphs">HTML5</text>
+</svg>

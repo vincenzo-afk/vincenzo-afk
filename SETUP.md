@@ -14,7 +14,8 @@ If a run fails, nothing is committed and the last good version stays up.
 |---|---|---|
 | `README.md` | The profile page | Yes, except between `<!-- AUTO:… -->` markers |
 | `data/projects.json` | Projects listed under "Things I've built"; uses `name`, `repo` and `objective` | Yes |
-| `assets/art/*.svg` | Banner, illustration and icons | Yes |
+| `assets/art/*.svg` | Banner, illustration, code window and icons | Yes |
+| `assets/tools/*.svg` | Tool tiles; logos from Simple Icons (CC0) | Yes |
 | `assets/cards/*.svg` | Stat cards | No, regenerated daily |
 
 ## Run it locally

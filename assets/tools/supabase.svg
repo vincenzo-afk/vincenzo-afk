@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="46" viewBox="0 0 142 46" role="img" aria-label="Supabase">
+<title>Supabase</title>
+<rect x=".75" y=".75" width="140.5" height="44.5" rx="9" fill="#2e3440" stroke="#4c566a" stroke-width="1.5"/>
+<path transform="translate(14 10) scale(1.0833)" fill="#3fcf8e" d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/>
+<text x="52" y="29" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#eceff4" textLength="74" lengthAdjust="spacingAndGlyphs">Supabase</text>
+</svg>

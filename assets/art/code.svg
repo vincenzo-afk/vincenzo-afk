@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="402" viewBox="0 0 840 402" role="img" aria-label="Code listing the tools I use">
+<title>Code listing the tools I use</title>
+<rect width="840" height="402" rx="10" fill="#2e3440"/><path d="M0 42V10A10 10 0 0 1 10 0H830A10 10 0 0 1 840 10V42Z" fill="#3b4252"/>
+<circle cx="22" cy="21" r="6.5" fill="#ff5f57"/><circle cx="43" cy="21" r="6.5" fill="#febc2e"/><circle cx="64" cy="21" r="6.5" fill="#28c840"/>
+<text x="420" y="26" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="14" fill="#aeb8c9">about-me.ts</text>
+<g font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="15.5">
+<text x="38" y="78" text-anchor="end" fill="#616e88">1</text>
+<text x="58.0" y="78" fill="#7b88a1" textLength="204.0">// tools_I_use organized</text>
+<text x="38" y="105" text-anchor="end" fill="#616e88">2</text>
+<text x="38" y="132" text-anchor="end" fill="#616e88">3</text>
+<text x="58.0" y="132" fill="#81a1c1" textLength="42.5">class</text>
+<text x="109.0" y="132" fill="#8fbcbb" textLength="42.5">About</text>
+<text x="160.0" y="132" fill="#81a1c1" textLength="59.5">extends</text>
+<text x="228.0" y="132" fill="#8fbcbb" textLength="17.0">Me</text>
+<text x="253.5" y="132" fill="#eceff4" textLength="8.5">{</text>
+<text x="38" y="159" text-anchor="end" fill="#616e88">4</text>
+<text x="75.0" y="159" fill="#81a1c1" textLength="68.0">readonly</text>
+<text x="151.5" y="159" fill="#d8dee9" textLength="59.5">myTools</text>
+<text x="219.5" y="159" fill="#eceff4" textLength="25.5">= {</text>
+<text x="38" y="186" text-anchor="end" fill="#616e88">5</text>
+<text x="92.0" y="186" fill="#88c0d0" textLength="76.5">languages</text>
+<text x="168.5" y="186" fill="#eceff4" textLength="25.5">: [</text>
+<text x="194.0" y="186" fill="#a3be8c" textLength="102.0">&quot;TypeScript&quot;</text>
+<text x="296.0" y="186" fill="#eceff4" textLength="8.5">,</text>
+<text x="313.0" y="186" fill="#a3be8c" textLength="102.0">&quot;JavaScript&quot;</text>
+<text x="415.0" y="186" fill="#eceff4" textLength="8.5">,</text>
+<text x="432.0" y="186" fill="#a3be8c" textLength="68.0">&quot;Python&quot;</text>
+<text x="500.0" y="186" fill="#eceff4" textLength="8.5">,</text>
+<text x="517.0" y="186" fill="#a3be8c" textLength="51.0">&quot;Rust&quot;</text>
+<text x="568.0" y="186" fill="#eceff4" textLength="8.5">,</text>
+<text x="585.0" y="186" fill="#a3be8c" textLength="51.0">&quot;Java&quot;</text>
+<text x="636.0" y="186" fill="#eceff4" textLength="8.5">,</text>
+<text x="653.0" y="186" fill="#a3be8c" textLength="68.0">&quot;Kotlin&quot;</text>
+<text x="721.0" y="186" fill="#eceff4" textLength="8.5">,</text>
+<text x="738.0" y="186" fill="#a3be8c" textLength="51.0">&quot;Dart&quot;</text>
+<text x="789.0" y="186" fill="#eceff4" textLength="17.0">],</text>
+<text x="38" y="213" text-anchor="end" fill="#616e88">6</text>
+<text x="92.0" y="213" fill="#88c0d0" textLength="51.0">markup</text>
+<text x="143.0" y="213" fill="#eceff4" textLength="25.5">: [</text>
+<text x="168.5" y="213" fill="#a3be8c" textLength="51.0">&quot;HTML&quot;</text>
+<text x="219.5" y="213" fill="#eceff4" textLength="8.5">,</text>
+<text x="236.5" y="213" fill="#a3be8c" textLength="42.5">&quot;CSS&quot;</text>
+<text x="279.0" y="213" fill="#eceff4" textLength="17.0">],</text>
+<text x="38" y="240" text-anchor="end" fill="#616e88">7</text>
+<text x="92.0" y="240" fill="#88c0d0" textLength="85.0">frameworks</text>
+<text x="177.0" y="240" fill="#eceff4" textLength="25.5">: [</text>
+<text x="202.5" y="240" fill="#a3be8c" textLength="59.5">&quot;React&quot;</text>
+<text x="262.0" y="240" fill="#eceff4" textLength="8.5">,</text>
+<text x="279.0" y="240" fill="#a3be8c" textLength="76.5">&quot;Next.js&quot;</text>
+<text x="355.5" y="240" fill="#eceff4" textLength="8.5">,</text>
+<text x="372.5" y="240" fill="#a3be8c" textLength="85.0">&quot;Electron&quot;</text>
+<text x="457.5" y="240" fill="#eceff4" textLength="8.5">,</text>
+<text x="474.5" y="240" fill="#a3be8c" textLength="76.5">&quot;FastAPI&quot;</text>
+<text x="551.0" y="240" fill="#eceff4" textLength="8.5">,</text>
+<text x="568.0" y="240" fill="#a3be8c" textLength="59.5">&quot;Flask&quot;</text>
+<text x="627.5" y="240" fill="#eceff4" textLength="17.0">],</text>
+<text x="38" y="267" text-anchor="end" fill="#616e88">8</text>
+<text x="92.0" y="267" fill="#88c0d0" textLength="17.0">ai</text>
+<text x="109.0" y="267" fill="#eceff4" textLength="25.5">: [</text>
+<text x="134.5" y="267" fill="#a3be8c" textLength="76.5">&quot;PyTorch&quot;</text>
+<text x="211.0" y="267" fill="#eceff4" textLength="8.5">,</text>
+<text x="228.0" y="267" fill="#a3be8c" textLength="119.0">&quot;Transformers&quot;</text>
+<text x="347.0" y="267" fill="#eceff4" textLength="8.5">,</text>
+<text x="364.0" y="267" fill="#a3be8c" textLength="42.5">&quot;RAG&quot;</text>
+<text x="406.5" y="267" fill="#eceff4" textLength="8.5">,</text>
+<text x="423.5" y="267" fill="#a3be8c" textLength="42.5">&quot;MCP&quot;</text>
+<text x="466.0" y="267" fill="#eceff4" textLength="8.5">,</text>
+<text x="483.0" y="267" fill="#a3be8c" textLength="68.0">&quot;Agents&quot;</text>
+<text x="551.0" y="267" fill="#eceff4" textLength="17.0">],</text>
+<text x="38" y="294" text-anchor="end" fill="#616e88">9</text>
+<text x="92.0" y="294" fill="#88c0d0" textLength="76.5">databases</text>
+<text x="168.5" y="294" fill="#eceff4" textLength="25.5">: [</text>
+<text x="194.0" y="294" fill="#a3be8c" textLength="102.0">&quot;PostgreSQL&quot;</text>
+<text x="296.0" y="294" fill="#eceff4" textLength="8.5">,</text>
+<text x="313.0" y="294" fill="#a3be8c" textLength="59.5">&quot;Redis&quot;</text>
+<text x="372.5" y="294" fill="#eceff4" textLength="8.5">,</text>
+<text x="389.5" y="294" fill="#a3be8c" textLength="68.0">&quot;SQLite&quot;</text>
+<text x="457.5" y="294" fill="#eceff4" textLength="8.5">,</text>
+<text x="474.5" y="294" fill="#a3be8c" textLength="85.0">&quot;Supabase&quot;</text>
+<text x="559.5" y="294" fill="#eceff4" textLength="17.0">],</text>
+<text x="38" y="321" text-anchor="end" fill="#616e88">10</text>
+<text x="92.0" y="321" fill="#88c0d0" textLength="85.0">otherTools</text>
+<text x="177.0" y="321" fill="#eceff4" textLength="25.5">: [</text>
+<text x="202.5" y="321" fill="#a3be8c" textLength="42.5">&quot;Git&quot;</text>
+<text x="245.0" y="321" fill="#eceff4" textLength="8.5">,</text>
+<text x="262.0" y="321" fill="#a3be8c" textLength="68.0">&quot;Docker&quot;</text>
+<text x="330.0" y="321" fill="#eceff4" textLength="8.5">,</text>
+<text x="347.0" y="321" fill="#a3be8c" textLength="136.0">&quot;GitHub Actions&quot;</text>
+<text x="483.0" y="321" fill="#eceff4" textLength="17.0">],</text>
+<text x="38" y="348" text-anchor="end" fill="#616e88">11</text>
+<text x="75.0" y="348" fill="#eceff4" textLength="17.0">};</text>
+<text x="38" y="375" text-anchor="end" fill="#616e88">12</text>
+<text x="58.0" y="375" fill="#eceff4" textLength="8.5">}</text>
+<rect x="69.8" y="361" width="2.5" height="18" fill="#88c0d0"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+</g>
+</svg>

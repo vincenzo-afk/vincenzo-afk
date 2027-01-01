@@ -205,7 +205,8 @@ const regions = {
     }
     return [`| [**${p.name}**](${r.url}) | ${p.objective.replace(/\|/g, "\\|")} | ${r.stargazerCount} |`];
   })].join("\n"),
-  updated: `<sub>Stats refresh once a day · last updated ${day(new Date())}</sub>`,
+  // shields.io turns the timestamp into "5 hours ago" at view time, so it stays right between runs.
+  updated: `![Last updated](https://img.shields.io/date/${Math.floor(Date.now() / 1000)}?label=updated&style=flat&color=5e81ac)`,
 };
 
 let readme = fs.readFileSync("README.md", "utf8");
