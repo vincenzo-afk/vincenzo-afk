@@ -37,7 +37,7 @@ CLASS ............. Full Stack Developer / AI Engineer
 SPECIALIZATION .... AI Systems · LLMs · Agents · Automation
 LOCATION .......... Tamil Nadu, India
 OBJECTIVE ......... Build useful systems beyond the demo.
-STATUS ............ ● BUILDING (Fyndagent pushed 1h ago)
+STATUS ............ ● BUILDING (Fyndagent pushed 1m ago)
 
 PRIMARY ........... AI Systems
 ACTIVE ............ Full Stack Engineering
@@ -52,7 +52,7 @@ EXPERIMENTAL ...... Speech / Multimodal / Blockchain identity
 [![skill tree — click for loadout](assets/skill-tree.svg)](#-loadout)
 
 <!-- OS:skill-mix -->
-Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Rust 2 · Dart 2 · Java 2 · CSS 2** — 113 public repos. Language counts describe the repos, not skill claims.
+Live language mix behind this tree (real repo data, Jan 2027): **TypeScript 32 · JavaScript 28 · Python 26 · Kotlin 3 · HTML 3 · Rust 2 · Dart 2 · Java 2 · CSS 2** — 113 public repos. Language counts describe the repos, not skill claims.
 <!-- /OS:skill-mix -->
 
 ---
@@ -61,15 +61,15 @@ Live language mix behind this tree (real repo data, Dec 2026): **TypeScript 32 �
 [![telemetry — click for live profile](assets/telemetry.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:telemetry-table -->
-| Metric | Live value (2026-12-31) | Source |
+| Metric | Live value (2027-01-01) | Source |
 |---|---|---|
 | Public repositories | **113** | `api.github.com/users/vincenzo-afk` |
 | Stars earned | **3,238** | sum of `stargazers_count` over all repos |
-| Contributions (1y) | **4,847** | public contribution graph (parsed, no auth) |
+| Contributions (1y) | **4,906** | public contribution graph (parsed, no auth) |
 | Followers / Following | **167 / 147** | user profile |
 | Forks | **32** | sum of `forks_count` |
-| Last push | **Fyndagent, 1h ago** | repos sorted by `pushed_at` |
-| Fresh builds | Fyndagent · KingstonConnect · foodiexz | last 3 pushes |
+| Last push | **Fyndagent, 1m ago** | repos sorted by `pushed_at` |
+| Fresh builds | Fyndagent · IRIS · vincenzo-afk | last 3 pushes |
 
 Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is unreachable the cards show the last known state instead of an error.
 <!-- /OS:telemetry-table -->
@@ -85,7 +85,7 @@ Regenerated every 6h by `.github/workflows/update-profile.yml`. If the API is un
 | 001 | **DEVNEXUS** — AI-powered developer command center: GitHub context, progress narratives, smart TODOs, hackathon planning. | ● OPERATIONAL | [vincenzo-afk/DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) · 41★ · 3mo ago |
 | 002 | **NEXUS-ENGINE** — Full-featured search engine in Rust — local filesystem + web crawl with BM25+PageRank ranking. | ● OPERATIONAL | [vincenzo-afk/NEXUS-ENGINE](https://github.com/vincenzo-afk/NEXUS-ENGINE) · 40★ · 3d ago |
 | 003 | **Zen-2** — 124M-parameter decoder-only LLM from scratch — RoPE, RMSNorm, SwiGLU, GQA, KV Cache, BPE. | ● RESEARCH | [vincenzo-afk/Zen-2](https://github.com/vincenzo-afk/Zen-2) · 38★ · 4mo ago |
-| 004 | **NOVA-exe** — Local-first desktop AI agent platform. Most recently pushed repo — under active construction. | ● BUILDING | [vincenzo-afk/NOVA-exe](https://github.com/vincenzo-afk/NOVA-exe) · 23★ · 2mo ago |
+| 004 | **NOVA-exe** — Local-first desktop AI agent platform. Most recently pushed repo — under active construction. | ● BUILDING | [vincenzo-afk/NOVA-exe](https://github.com/vincenzo-afk/NOVA-exe) · 23★ · 3mo ago |
 | 005 | **Kernel-One** — Industrial AI operating environment — every AI action controlled, auditable, permission-aware. | ● BUILDING | [vincenzo-afk/Kernel-One](https://github.com/vincenzo-afk/Kernel-One) · 23★ · 3mo ago |
 | 006 | **CypherID** — Blockchain-based secure platform for identity, access control, and digital asset management. | ● BUILDING | [vincenzo-afk/CypherID](https://github.com/vincenzo-afk/CypherID) · 27★ · 2mo ago |
 | 007 | **WIFI-SENSE** — WiFi CSI-based human presence, occupancy, zone and activity detection dashboard. No cameras. | ● OPERATIONAL | [vincenzo-afk/WIFI-based-human-presence-detection-system](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 46★ · 4mo ago |
@@ -101,7 +101,7 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 [![live game — click for the real contribution graph](assets/contribution-game.svg)](https://github.com/vincenzo-afk)
 
 <!-- OS:season-note -->
-**🌌 NOW PLAYING: GALAXY** — fueled by **4,847 real contributions** across **219 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
+**🌌 NOW PLAYING: GALAXY** — fueled by **4,906 real contributions** across **220 active days**. Season rotates automatically every week: 🚀 SPACE MISSION → 🐍 SNAKE RUN → 👾 PAC-MAN → 🏎️ CODE RACING → 🌌 GALAXY. Next up: **🚀 SPACE MISSION**. The game changes; the grind data never lies.
 <!-- /OS:season-note -->
 
 ## 🎮 LEVEL SYSTEM *(custom profile gamification — not an official GitHub score)*
@@ -110,12 +110,12 @@ Progress bars are manual build estimates; stars + last-push are live from the AP
 ```text
 BK // LEVEL 11
 
-XP  ██░░░░░░░░░░░░░░░░░░░░  8%  (14,738 XP)
+XP  ██░░░░░░░░░░░░░░░░░░░░  10%  (14,797 XP)
 
 REPOS ×113 ............ +20 XP each
 STARS ×3,238 ......... +2 XP each
 FOLLOWERS ×167 ....... +5 XP each
-GRIND ×4,847 .... +1 XP each
+GRIND ×4,906 .... +1 XP each
 ```
 <!-- /OS:level -->
 
@@ -169,13 +169,13 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 
 <!-- OS:transmissions -->
 ```text
-21:20  opened PR #73 in Fyndagent
-21:17  merged PR #72 in Fyndagent
-21:07  opened PR #72 in Fyndagent
-21:03  opened PR #71 in Fyndagent
-21:00  merged PR #70 in Fyndagent
-20:23  pushed to Fyndagent
-19:50  opened PR #70 in Fyndagent
+05:46  merged PR #78 in Fyndagent
+05:33  opened PR #81 in Fyndagent
+05:32  merged PR #80 in Fyndagent
+05:20  merged PR #79 in Fyndagent
+05:08  opened PR #80 in Fyndagent
+03:25  pushed to Fyndagent
+04:37  pushed to Fyndagent
 ```
 <!-- /OS:transmissions -->
 
@@ -193,7 +193,7 @@ Real public events, refreshed by the pipeline (`data/transmissions.json`):
 │ Kernel-One        ● DEVELOPMENT     │
 │ CypherID          ● DEVELOPMENT     │
 │                                     │
-│ LAST SYNC         2026-12-31 UTC    │
+│ LAST SYNC         2027-01-01 UTC    │
 └─────────────────────────────────────┘
 ```
 
@@ -237,7 +237,7 @@ Every node links back to its mission row above — one engineering journey, not 
 └── 113 public repos, 3200+ stars — search engines in Rust, WiFi sensing, RAG, agent infrastructure
 
 NOW
-└── Building systems instead of demos — Fyndagent, KingstonConnect, foodiexz in active development
+└── Building systems instead of demos — Fyndagent, IRIS, vincenzo-afk in active development
 ```
 <!-- /OS:lore -->
 
@@ -298,7 +298,7 @@ SIDE QUESTS
 ## 📊 DEVELOPER TELEMETRY
 
 <!-- OS:top-repos -->
-Top repositories by stars (live, 2026-12-31) — click any row to warp in:
+Top repositories by stars (live, 2027-01-01) — click any row to warp in:
 
 | Repo | ★ | Lang | Last push |
 |---|---|---|---|
@@ -307,7 +307,7 @@ Top repositories by stars (live, 2026-12-31) — click any row to warp in:
 | [KingstonConnect](https://github.com/vincenzo-afk/KingstonConnect) | 42 | TypeScript | Dec 31 |
 | [ATTENDENCE-HUB](https://github.com/vincenzo-afk/ATTENDENCE-HUB) | 41 | JavaScript | Sep 07 |
 | [DEVNEXUS](https://github.com/vincenzo-afk/DEVNEXUS) | 41 | TypeScript | Sep 03 |
-| [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | 40 | Python | Dec 31 |
+| [Fyndagent](https://github.com/vincenzo-afk/Fyndagent) | 40 | Python | Jan 01 |
 | [vincenzo-afk](https://github.com/vincenzo-afk/vincenzo-afk) | 40 | JavaScript | Dec 31 |
 <!-- /OS:top-repos -->
 
@@ -343,8 +343,8 @@ Something better was installed.
 <!-- OS:footer -->
 ```
 ────────────────────────────────────────
-BK.DEV SYSTEM · VERSION 26.12.31
-LAST SYNCHRONIZED 2026-12-31 UTC · SOURCE api.github.com/users/vincenzo-afk
+BK.DEV SYSTEM · VERSION 27.01.01
+LAST SYNCHRONIZED 2027-01-01 UTC · SOURCE api.github.com/users/vincenzo-afk
 Built with: GitHub API · GitHub Actions · Node · SVG · SMIL
 [ SOURCE ] [ PROJECTS ] [ CONTACT: itsmebk2007@gmail.com ]
 ────────────────────────────────────────
