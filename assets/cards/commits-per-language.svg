@@ -5,13 +5,13 @@
 <rect x="24" y="59" width="13" height="13" rx="2" fill="#3572A5"/><text x="46" y="70" font-size="14" fill="#e5e9f0">Python</text><text x="174" y="70" font-size="13" text-anchor="end" fill="#aeb8c9">34%</text>
 <rect x="24" y="81" width="13" height="13" rx="2" fill="#3178c6"/><text x="46" y="92" font-size="14" fill="#e5e9f0">TypeScript</text><text x="174" y="92" font-size="13" text-anchor="end" fill="#aeb8c9">25%</text>
 <rect x="24" y="103" width="13" height="13" rx="2" fill="#f1e05a"/><text x="46" y="114" font-size="14" fill="#e5e9f0">JavaScript</text><text x="174" y="114" font-size="13" text-anchor="end" fill="#aeb8c9">25%</text>
-<rect x="24" y="125" width="13" height="13" rx="2" fill="#b07219"/><text x="46" y="136" font-size="14" fill="#e5e9f0">Java</text><text x="174" y="136" font-size="13" text-anchor="end" fill="#aeb8c9">9%</text>
+<rect x="24" y="125" width="13" height="13" rx="2" fill="#b07219"/><text x="46" y="136" font-size="14" fill="#e5e9f0">Java</text><text x="174" y="136" font-size="13" text-anchor="end" fill="#aeb8c9">8%</text>
 <rect x="24" y="147" width="13" height="13" rx="2" fill="#00B4AB"/><text x="46" y="158" font-size="14" fill="#e5e9f0">Dart</text><text x="174" y="158" font-size="13" text-anchor="end" fill="#aeb8c9">4%</text>
 <rect x="24" y="169" width="13" height="13" rx="2" fill="#7b88a1"/><text x="46" y="180" font-size="14" fill="#e5e9f0">Other</text><text x="174" y="180" font-size="13" text-anchor="end" fill="#aeb8c9">4%</text>
-<path d="M256.00 61.00A57 57 0 0 1 304.84 147.38L282.56 133.98A31 31 0 0 0 256.00 87.00Z" fill="#3572A5" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M304.84 147.38A57 57 0 0 1 226.05 166.50L239.71 144.38A31 31 0 0 0 282.56 133.98Z" fill="#3178c6" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M226.05 166.50A57 57 0 0 1 207.50 88.05L229.62 101.71A31 31 0 0 0 239.71 144.38Z" fill="#f1e05a" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M207.50 88.05A57 57 0 0 1 229.58 67.49L241.63 90.53A31 31 0 0 0 229.62 101.71Z" fill="#b07219" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M229.58 67.49A57 57 0 0 1 241.88 62.78L248.32 87.97A31 31 0 0 0 241.63 90.53Z" fill="#00B4AB" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M241.88 62.78A57 57 0 0 1 256.00 61.00L256.00 87.00A31 31 0 0 0 248.32 87.97Z" fill="#7b88a1" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M256.00 61.00A57 57 0 0 1 304.97 147.17L282.63 133.86A31 31 0 0 0 256.00 87.00Z" fill="#3572A5" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M304.97 147.17A57 57 0 0 1 225.90 166.40L239.63 144.32A31 31 0 0 0 282.63 133.86Z" fill="#3178c6" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M225.90 166.40A57 57 0 0 1 207.61 87.88L229.68 101.62A31 31 0 0 0 239.63 144.32Z" fill="#f1e05a" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M207.61 87.88A57 57 0 0 1 229.67 67.45L241.68 90.51A31 31 0 0 0 229.68 101.62Z" fill="#b07219" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M229.67 67.45A57 57 0 0 1 241.92 62.77L248.34 87.96A31 31 0 0 0 241.68 90.51Z" fill="#00B4AB" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M241.92 62.77A57 57 0 0 1 256.00 61.00L256.00 87.00A31 31 0 0 0 248.34 87.96Z" fill="#7b88a1" stroke="#2e3440" stroke-width="1.5"/>
 </svg>
