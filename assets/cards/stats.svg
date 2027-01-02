@@ -2,9 +2,9 @@
 <title>Stats</title>
 <rect width="340" height="200" rx="6" fill="#2e3440"/>
 <text x="24" y="38" font-size="20" fill="#88c0d0">Stats</text>
-<circle cx="29" cy="67" r="4" fill="#88c0d0"/><text x="44" y="72" font-size="15" fill="#e5e9f0">Total stars</text><text x="316" y="72" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">3,240</text>
-<circle cx="29" cy="93" r="4" fill="#88c0d0"/><text x="44" y="98" font-size="15" fill="#e5e9f0">Commits (last year)</text><text x="316" y="98" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">4,363</text>
-<circle cx="29" cy="119" r="4" fill="#88c0d0"/><text x="44" y="124" font-size="15" fill="#e5e9f0">Pull requests (last year)</text><text x="316" y="124" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">137</text>
+<circle cx="29" cy="67" r="4" fill="#88c0d0"/><text x="44" y="72" font-size="15" fill="#e5e9f0">Total stars</text><text x="316" y="72" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">3,241</text>
+<circle cx="29" cy="93" r="4" fill="#88c0d0"/><text x="44" y="98" font-size="15" fill="#e5e9f0">Commits (last year)</text><text x="316" y="98" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">4,364</text>
+<circle cx="29" cy="119" r="4" fill="#88c0d0"/><text x="44" y="124" font-size="15" fill="#e5e9f0">Pull requests (last year)</text><text x="316" y="124" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">138</text>
 <circle cx="29" cy="145" r="4" fill="#88c0d0"/><text x="44" y="150" font-size="15" fill="#e5e9f0">Issues (last year)</text><text x="316" y="150" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">4</text>
-<circle cx="29" cy="171" r="4" fill="#88c0d0"/><text x="44" y="176" font-size="15" fill="#e5e9f0">Public repos</text><text x="316" y="176" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">114</text>
+<circle cx="29" cy="171" r="4" fill="#88c0d0"/><text x="44" y="176" font-size="15" fill="#e5e9f0">Public repos</text><text x="316" y="176" font-size="15" font-weight="600" text-anchor="end" fill="#e5e9f0">115</text>
 </svg>

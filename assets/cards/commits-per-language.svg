@@ -8,10 +8,10 @@
 <rect x="24" y="125" width="13" height="13" rx="2" fill="#b07219"/><text x="46" y="136" font-size="14" fill="#e5e9f0">Java</text><text x="174" y="136" font-size="13" text-anchor="end" fill="#aeb8c9">8%</text>
 <rect x="24" y="147" width="13" height="13" rx="2" fill="#00B4AB"/><text x="46" y="158" font-size="14" fill="#e5e9f0">Dart</text><text x="174" y="158" font-size="13" text-anchor="end" fill="#aeb8c9">4%</text>
 <rect x="24" y="169" width="13" height="13" rx="2" fill="#7b88a1"/><text x="46" y="180" font-size="14" fill="#e5e9f0">Other</text><text x="174" y="180" font-size="13" text-anchor="end" fill="#aeb8c9">4%</text>
-<path d="M256.00 61.00A57 57 0 0 1 305.03 147.07L282.67 133.81A31 31 0 0 0 256.00 87.00Z" fill="#3572A5" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M305.03 147.07A57 57 0 0 1 226.06 166.51L239.72 144.38A31 31 0 0 0 282.67 133.81Z" fill="#3178c6" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M226.06 166.51A57 57 0 0 1 207.64 87.84L229.70 101.59A31 31 0 0 0 239.72 144.38Z" fill="#f1e05a" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M207.64 87.84A57 57 0 0 1 229.69 67.43L241.69 90.50A31 31 0 0 0 229.70 101.59Z" fill="#b07219" stroke="#2e3440" stroke-width="1.5"/>
-<path d="M229.69 67.43A57 57 0 0 1 241.94 62.76L248.35 87.96A31 31 0 0 0 241.69 90.50Z" fill="#00B4AB" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M256.00 61.00A57 57 0 0 1 305.04 147.05L282.67 133.80A31 31 0 0 0 256.00 87.00Z" fill="#3572A5" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M305.04 147.05A57 57 0 0 1 226.10 166.53L239.74 144.39A31 31 0 0 0 282.67 133.80Z" fill="#3178c6" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M226.10 166.53A57 57 0 0 1 207.64 87.82L229.70 101.59A31 31 0 0 0 239.74 144.39Z" fill="#f1e05a" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M207.64 87.82A57 57 0 0 1 229.70 67.43L241.69 90.50A31 31 0 0 0 229.70 101.59Z" fill="#b07219" stroke="#2e3440" stroke-width="1.5"/>
+<path d="M229.70 67.43A57 57 0 0 1 241.94 62.76L248.35 87.96A31 31 0 0 0 241.69 90.50Z" fill="#00B4AB" stroke="#2e3440" stroke-width="1.5"/>
 <path d="M241.94 62.76A57 57 0 0 1 256.00 61.00L256.00 87.00A31 31 0 0 0 248.35 87.96Z" fill="#7b88a1" stroke="#2e3440" stroke-width="1.5"/>
 </svg>
